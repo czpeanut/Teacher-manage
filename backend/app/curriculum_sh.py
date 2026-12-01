@@ -8,13 +8,13 @@ SH_CURRICULUM = [
         "sort_order": 29, "badge_text": "觀念 29", "page_ref": "高一上 Ch1", "min_d": 1.0, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 實數性質、算幾不等式與絕對值</h1>
           <div class="board-sub">
-            <div><span class="cy">算幾不等式</span>：a, b &gt; 0 → <span class="red-mark-box"><span class="frac"><span class="num">a+b</span><span class="den">2</span></span> ≥ <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">ab</span></span></span>（等號成立於 a=b）</div>
+            <div><span class="cy">算幾不等式</span>：a, b &gt; 0 → <span class="red-mark-box"><span class="frac"><span class="num">a+b</span><span class="den">2</span></span> ≥ <span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">ab</span></span></span>（等號成立於 a=b）</div>
             <div><span class="cy">絕對值不等式</span>：|x − a| &lt; r → <span class="red-underline">a − r &lt; x &lt; a + r</span></div>
-            <div><span class="cy">雙重根號</span>：√[(a+b) ± 2<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">ab</span></span>] = √a ± √b（a&gt;b）</div>
+            <div><span class="cy">雙重根號</span>：<span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">(a+b) ± 2<span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">ab</span></span></span></span> = <span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">a</span></span> ± <span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">b</span></span>（a&gt;b）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>例：x &gt; 0，求 x + <span class="frac"><span class="num">9</span><span class="den">x</span></span> 最小值？</div>
-            <div><span class="frac"><span class="num">x + 9/x</span><span class="den">2</span></span> ≥ <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">x · <span class="frac"><span class="num">9</span><span class="den">x</span></span></span></span> = 3 → 最小值 = <span class="red-mark-box">6</span></div>
+            <div><span class="frac"><span class="num">x + 9/x</span><span class="den">2</span></span> ≥ <span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">x · <span class="frac"><span class="num">9</span><span class="den">x</span></span></span></span> = 3 → 最小值 = <span class="red-mark-box">6</span></div>
             <div>此時 x = 9/x → <span class="cy">x = 3</span></div>
           </div>""",
         "footer_note_html": "* 速解：絕對值分段討論找「折點」；算幾不等式必須檢查「正數」與「等號是否成立」",
@@ -49,12 +49,12 @@ SH_CURRICULUM = [
           <div class="board-sub">
             <div><span class="cy">斜率 m</span> ＝ <span class="frac"><span class="num">y<sub>2</sub> − y<sub>1</sub></span><span class="den">x<sub>2</sub> − x<sub>1</sub></span></span>；兩線平行 <span class="cy">m<sub>1</sub>=m<sub>2</sub></span>；垂直 <span class="red-mark-box">m<sub>1</sub>·m<sub>2</sub> = −1</span></div>
             <div><span class="cy">點斜式</span>：過 (x<sub>0</sub>, y<sub>0</sub>) 斜率 m → y − y<sub>0</sub> = m(x − x<sub>0</sub>)</div>
-            <div><span class="cy">點線距離</span>：d(P, L) ＝ <span class="red-underline"><span class="frac"><span class="num">|ax<sub>0</sub> + by<sub>0</sub> + c|</span><span class="den"><span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">a<sup>2</sup> + b<sup>2</sup></span></span></span></span></span></div>
+            <div><span class="cy">點線距離</span>：d(P, L) ＝ <span class="red-underline"><span class="frac"><span class="num">|ax<sub>0</sub> + by<sub>0</sub> + c|</span><span class="den"><span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">a<sup>2</sup> + b<sup>2</sup></span></span></span></span></span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>設 L：3x + 4y − 5 = 0，與其平行直線設為 <span class="cy">3x + 4y + k = 0</span></div>
             <div>與其垂直直線設為 <span class="cy">4x − 3y + k = 0</span></div>
-            <div>兩平行線距離公式：<span class="red-mark-box"><span class="frac"><span class="num">|c<sub>1</sub> − c<sub>2</sub>|</span><span class="den"><span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">a<sup>2</sup> + b<sup>2</sup></span></span></span></span></span></div>
+            <div>兩平行線距離公式：<span class="red-mark-box"><span class="frac"><span class="num">|c<sub>1</sub> − c<sub>2</sub>|</span><span class="den"><span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">a<sup>2</sup> + b<sup>2</sup></span></span></span></span></span></div>
           </div>""",
         "footer_note_html": "* 速解：已知對稱軸求對稱點，用「中點在線上」＋「連線斜率垂直」兩式聯立",
         "guide_html": "高一直線最核心技巧是「平行換常數、垂直係數交換加負號」，不需反覆重算斜率。",
@@ -78,7 +78,7 @@ SH_CURRICULUM = [
             <text x="86" y="42" font-size="10" font-weight="800" fill="#B45309">d</text>
             <text x="116" y="46" font-size="10" font-weight="800">r</text>
             <text x="235" y="42" text-anchor="middle" font-size="12" font-weight="800">弦長公式：</text>
-            <text x="235" y="64" text-anchor="middle" font-size="12" font-weight="800" fill="#DC2626">2<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">r<sup>2</sup> − d<sup>2</sup></span></span></text>
+            <text x="235" y="64" text-anchor="middle" font-size="12" font-weight="800" fill="#DC2626">2<span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">r<sup>2</sup> − d<sup>2</sup></span></span></text>
           </svg>""",
         "footer_note_html": "* 速解：過圓上一點 (x₀, y₀) 求切線：直接「拆一半代入」→ (x₀−h)(x−h)+(y₀−k)(y−k)=r²",
         "guide_html": "圓外一點求切線必有兩條，若用點斜式只算出一個斜率 m，另一條一定是鉛直線 x = x<sub>0</sub>！",
@@ -192,7 +192,7 @@ SH_CURRICULUM = [
             <div><span class="cy">最小平方法迴歸直線</span>：必過 <span class="red-underline">(μ_x, μ_y)</span>，斜率 m = r · (σ_y / σ_x)</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>標準差計算快捷式：σ = <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body"><span class="frac"><span class="num">Σx<sub>i</sub><sup>2</sup></span><span class="den">n</span></span> − μ<sup>2</sup></span></span></div>
+            <div>標準差計算快捷式：σ = <span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body"><span class="frac"><span class="num">Σx<sub>i</sub><sup>2</sup></span><span class="den">n</span></span> − μ<sup>2</sup></span></span></div>
             <div>標準化數據 z<sub>i</sub> = <span class="frac"><span class="num">x<sub>i</sub> − μ</span><span class="den">σ</span></span> → 新平均 0、新標準差 1</div>
             <div>r 不受正向伸縮平移影響（若 a, c 異號則 r 變號）</div>
           </div>""",
@@ -250,11 +250,11 @@ SH_CURRICULUM = [
             <div><span class="cy">和角公式</span>：sin(α±β) = sinαcosβ ± cosαsinβ</div>
             <div>&nbsp;&nbsp;cos(α±β) = cosαcosβ ∓ sinαsinβ</div>
             <div><span class="cy">二倍角</span>：cos2θ = 2cos<sup>2</sup>θ − 1 = 1 − 2sin<sup>2</sup>θ</div>
-            <div><span class="cy">疊合極值</span>：a sinθ + b cosθ ＝ <span class="red-mark-box"><span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">a<sup>2</sup>+b<sup>2</sup></span></span> sin(θ+φ)</span></div>
+            <div><span class="cy">疊合極值</span>：a sinθ + b cosθ ＝ <span class="red-mark-box"><span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">a<sup>2</sup>+b<sup>2</sup></span></span> sin(θ+φ)</span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>例：求 y = 3 sin x + 4 cos x + 2 的最大值？</div>
-            <div>振幅 = <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">3<sup>2</sup> + 4<sup>2</sup></span></span> = <span class="cy">5</span></div>
+            <div>振幅 = <span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">3<sup>2</sup> + 4<sup>2</sup></span></span> = <span class="cy">5</span></div>
             <div>最大値 = 5 + 2 = <span class="red-mark-box">7</span>；最小值 = −5 + 2 = <span class="red-mark-box">−3</span></div>
           </div>""",
         "footer_note_html": "* 速解：降次公式 sin²θ = (1−cos2θ)/2、cos²θ = (1+cos2θ)/2（微積分必用）",
@@ -293,7 +293,7 @@ SH_CURRICULUM = [
         "right_visual_html": """<div class="eq-box">
             <div>三點共線性質：OP = αOA + βOB 且 <span class="cy">α + β = 1</span></div>
             <div>投影量 = <span class="frac"><span class="num">u·v</span><span class="den">|v|</span></span>；正射影 = <span class="frac"><span class="num">u·v</span><span class="den">|v|<sup>2</sup></span></span> v</div>
-            <div>三角形面積 = <span class="red-mark-box">1/2 <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">|u|<sup>2</sup>|v|<sup>2</sup> − (u·v)<sup>2</sup></span></span></span> = 1/2 |x<sub>1</sub>y<sub>2</sub>−x<sub>2</sub>y<sub>1</sub>|</div>
+            <div>三角形面積 = <span class="red-mark-box">1/2 <span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">|u|<sup>2</sup>|v|<sup>2</sup> − (u·v)<sup>2</sup></span></span></span> = 1/2 |x<sub>1</sub>y<sub>2</sub>−x<sub>2</sub>y<sub>1</sub>|</div>
           </div>""",
         "footer_note_html": "* 速解：向量拆解「頭尾相接（AB = OB − OA）」，看到平方求極值用柯西",
         "guide_html": "平面向量是連結幾何與線性代數的關鍵，特別強調正射影公式不要背錯分母（是 |v|<sup>2</sup>）。",
@@ -374,7 +374,7 @@ SH_CURRICULUM = [
             <div>&nbsp;&nbsp;x = x<sub>0</sub> + lt, y = y<sub>0</sub> + mt, z = z<sub>0</sub> + nt（<span class="red-mark-box">t ∈ ℝ</span>）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>點到平面距離：<span class="red-mark-box"><span class="frac"><span class="num">|ax<sub>0</sub> + by<sub>0</sub> + cz<sub>0</sub> − d|</span><span class="den">√(a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup>)</span></span></span></div>
+            <div>點到平面距離：<span class="red-mark-box"><span class="frac"><span class="num">|ax<sub>0</sub> + by<sub>0</sub> + cz<sub>0</sub> − d|</span><span class="den"><span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup></span></span></span></span></span></div>
             <div>求線與面交點：將直線<span class="cy">參數式代入平面</span>解 t</div>
             <div>求點在平面投影點：設過該點、以 n 為方向之參數式</div>
           </div>""",
@@ -523,9 +523,9 @@ SH_CURRICULUM = [
         "sort_order": 55, "badge_text": "觀念 55", "page_ref": "選修下 Ch2", "min_d": 2.0, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 二項分布、常態分布與信賴區間</h1>
           <div class="board-sub">
-            <div><span class="cy">二項分布 B(n, p)</span>：期望值 E(X) = <span class="red-mark-box">np</span>；標準差 σ = <span class="red-underline"><span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">np(1−p)</span></span></span></div>
+            <div><span class="cy">二項分布 B(n, p)</span>：期望值 E(X) = <span class="red-mark-box">np</span>；標準差 σ = <span class="red-underline"><span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">np(1−p)</span></span></span></div>
             <div><span class="cy">常態分布 68-95-99.7</span>：±1σ(68%)、±2σ(95%)、±3σ(99.7%)</div>
-            <div><span class="cy">95% 信賴區間</span>：p̂ ± <span class="red-mark-box">2<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">p̂(1−p̂)/n</span></span></span></div>
+            <div><span class="cy">95% 信賴區間</span>：p̂ ± <span class="red-mark-box">2<span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">p̂(1−p̂)/n</span></span></span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>變異數計算公式：Var(X) = E(X<sup>2</sup>) − [E(X)]<sup>2</sup></div>

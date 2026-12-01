@@ -305,18 +305,8 @@ CHALKBOARD_CSS = r"""
       vertical-align: middle;
       margin: 0 2px;
     }
-    .sqrt-sign {
-      font-size: 1.15em;
-      line-height: 1;
-      padding-right: 1px;
-      transform: scaleY(1.08);
-    }
-    .sqrt-body {
-      border-top: 1.6px solid currentColor;
-      padding: 1px 3px 0 2px;
-      display: inline-block;
-      line-height: 1.25;
-    }
+    svg.sqrt-svg { width: 0.72em; height: auto; flex-shrink: 0; display: block; }
+.sqrt-body { border-top: 1.8px solid currentColor; padding: 2px 4px 0 2px; display: inline-block; line-height: 1.3; }
 
     .sys-eq {
       display: inline-flex;
