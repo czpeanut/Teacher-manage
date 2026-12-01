@@ -299,6 +299,81 @@ CHALKBOARD_CSS = r"""
       display: block;
     }
 
+    .sqrt {
+      display: inline-flex;
+      align-items: stretch;
+      vertical-align: middle;
+      margin: 0 2px;
+    }
+    .sqrt-sign {
+      font-size: 1.15em;
+      line-height: 1;
+      padding-right: 1px;
+      transform: scaleY(1.08);
+    }
+    .sqrt-body {
+      border-top: 1.6px solid currentColor;
+      padding: 1px 3px 0 2px;
+      display: inline-block;
+      line-height: 1.25;
+    }
+
+    .sys-eq {
+      display: inline-flex;
+      align-items: center;
+      vertical-align: middle;
+      margin: 3px 0;
+    }
+    .sys-brace {
+      font-size: 2.35em;
+      font-weight: 300;
+      line-height: 0.88;
+      padding-right: 4px;
+      font-family: 'Times New Roman', serif;
+    }
+    .sys-rows {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.5;
+    }
+
+    .mat {
+      display: inline-grid;
+      grid-template-columns: repeat(2, auto);
+      gap: 2px 10px;
+      padding: 2px 7px;
+      border-left: 2.2px solid currentColor;
+      border-right: 2.2px solid currentColor;
+      border-radius: 4px;
+      vertical-align: middle;
+      text-align: center;
+      line-height: 1.3;
+    }
+    .det {
+      display: inline-grid;
+      grid-template-columns: repeat(2, auto);
+      gap: 2px 10px;
+      padding: 2px 7px;
+      border-left: 1.8px solid currentColor;
+      border-right: 1.8px solid currentColor;
+      vertical-align: middle;
+      text-align: center;
+      line-height: 1.3;
+    }
+    .op-stack {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      vertical-align: middle;
+      line-height: 1.0;
+      margin: 0 2px;
+    }
+    .op-sup, .op-sub { font-size: 0.65em; line-height: 1; }
+    .op-main { font-size: 1.05em; line-height: 1.05; }
+    sub, sup { font-size: 0.72em; line-height: 0; position: relative; vertical-align: baseline; }
+    sup { top: -0.45em; }
+    sub { bottom: -0.22em; }
+
     .teaching-notes {
       background: #F8FAFC;
       border: 1.5px solid #CBD5E1;

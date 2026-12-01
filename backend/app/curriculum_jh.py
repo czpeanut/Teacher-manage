@@ -53,15 +53,15 @@ JH_CURRICULUM = [
         "sort_order": 3, "badge_text": "觀念 3", "page_ref": "七上 Ch1", "min_d": 1.2, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 指數律與科學記號</h1>
           <div class="board-sub">
-            <div>① <span class="cy">同底相乘</span>：aᵐ × aⁿ ＝ aᵐ⁺ⁿ</div>
-            <div>② <span class="cy">同底相除</span>：aᵐ ÷ aⁿ ＝ aᵐ⁻ⁿ（a⁰＝<span class="red-mark-box">1</span>）</div>
-            <div>③ <span class="cy">次方再次方</span>：(aᵐ)ⁿ ＝ aᵐˣⁿ</div>
-            <div>④ <span class="cy">科學記號</span>：a × 10ⁿ（<span class="red-underline">1 ≤ a &lt; 10</span>）</div>
+            <div>① <span class="cy">同底相乘</span>：a<sup>m</sup> × a<sup>n</sup> ＝ a<sup>m+n</sup></div>
+            <div>② <span class="cy">同底相除</span>：a<sup>m</sup> ÷ a<sup>n</sup> ＝ a<sup>m−n</sup>（a<sup>0</sup>＝<span class="red-mark-box">1</span>）</div>
+            <div>③ <span class="cy">次方再次方</span>：(a<sup>m</sup>)<sup>n</sup> ＝ a<sup>mxn</sup></div>
+            <div>④ <span class="cy">科學記號</span>：a × 10<sup>n</sup>（<span class="red-underline">1 ≤ a &lt; 10</span>）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>例 1：2⁵ × 2³ ÷ 2⁴ = 2⁵⁺³⁻⁴ = <span class="red-mark-box">2⁴ = 16</span></div>
-            <div>例 2：320000 = <span class="cy">3.2</span> × 10⁵</div>
-            <div>例 3：0.00045 = <span class="cy">4.5</span> × 10⁻⁴</div>
+            <div>例 1：2<sup>5</sup> × 2<sup>3</sup> ÷ 2<sup>4</sup> = 2<sup>5+3−4</sup> = <span class="red-mark-box">2<sup>4</sup> = 16</span></div>
+            <div>例 2：320000 = <span class="cy">3.2</span> × 10<sup>5</sup></div>
+            <div>例 3：0.00045 = <span class="cy">4.5</span> × 10<sup>−4</sup></div>
           </div>""",
         "footer_note_html": "* 速解：科學記號「左移幾位 10 的次方就加幾；右移就減幾」",
         "guide_html": "強調科學記號的 a 一定要介於 1 到 10 之間（含 1 不含 10），並用十的負次方連結小數點右移。",
@@ -78,9 +78,9 @@ JH_CURRICULUM = [
             <div><span class="cy">最小公倍數 [a, b]</span>：取<span class="red-mark-box">全部質因數、最大次方</span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>設 A = 2³ × 3² × 5，B = 2² × 3³ × 7</div>
-            <div>(A, B) = 2² × 3² = <span class="red-mark-box">36</span></div>
-            <div>[A, B] = <span class="cy">2³ × 3³ × 5 × 7</span></div>
+            <div>設 A = 2<sup>3</sup> × 3<sup>2</sup> × 5，B = 2<sup>2</sup> × 3<sup>3</sup> × 7</div>
+            <div>(A, B) = 2<sup>2</sup> × 3<sup>2</sup> = <span class="red-mark-box">36</span></div>
+            <div>[A, B] = <span class="cy">2<sup>3</sup> × 3<sup>3</sup> × 5 × 7</span></div>
             <div>性質：(A, B) × [A, B] = <span class="red-underline">A × B</span></div>
           </div>""",
         "footer_note_html": "* 速解：1 不是質數，2 是唯一的偶質數！",
@@ -136,7 +136,7 @@ JH_CURRICULUM = [
             <div><span class="cy">加減消去</span>：把 x 或 y 係數湊成<span class="red-mark-box">相同或相反數</span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>① 2x + y = 7 &nbsp;&nbsp; ② 3x − 2y = 0</div>
+            <div><span class="sys-eq"><span class="sys-brace">{</span><span class="sys-rows"><div>① 2x + y = 7</div><div>② 3x − 2y = 0</div></span></span></div>
             <div>①×<span class="cy">2</span>：4x + 2y = 14</div>
             <div>相加得 7x = 14 → <span class="red-mark-box">x = 2, y = 3</span></div>
           </div>""",
@@ -232,9 +232,9 @@ JH_CURRICULUM = [
         "sort_order": 12, "badge_text": "觀念 12", "page_ref": "八上 Ch1", "min_d": 1.0, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 三大乘法公式與幾何意義</h1>
           <div class="board-sub">
-            <div>① <span class="cy">和的平方</span>：(a + b)² ＝ a² + <span class="red-mark-box">2ab</span> + b²</div>
-            <div>② <span class="cy">差的平方</span>：(a − b)² ＝ a² − <span class="red-mark-box">2ab</span> + b²</div>
-            <div>③ <span class="cy">平方差</span>：(a + b)(a − b) ＝ <span class="red-underline">a² − b²</span></div>
+            <div>① <span class="cy">和的平方</span>：(a + b)<sup>2</sup> ＝ a<sup>2</sup> + <span class="red-mark-box">2ab</span> + b<sup>2</sup></div>
+            <div>② <span class="cy">差的平方</span>：(a − b)<sup>2</sup> ＝ a<sup>2</sup> − <span class="red-mark-box">2ab</span> + b<sup>2</sup></div>
+            <div>③ <span class="cy">平方差</span>：(a + b)(a − b) ＝ <span class="red-underline">a<sup>2</sup> − b<sup>2</sup></span></div>
           </div>""",
         "right_visual_html": """<svg viewBox="0 0 320 105" xmlns="http://www.w3.org/2000/svg">
             <rect x="35" y="10" width="85" height="85" fill="none" stroke="#111827" stroke-width="2"/>
@@ -248,7 +248,7 @@ JH_CURRICULUM = [
             <text x="225" y="68" text-anchor="middle" font-size="12" font-weight="800" fill="#DC2626">= 40000 − 400 + 1 = 39601</text>
           </svg>""",
         "footer_note_html": "* 速解：(a+b)² 絕對不是 a²+b²！中間永遠多兩塊長方形 2ab",
-        "guide_html": "用正方形面積切四塊的幾何圖，徹底根除學生「(a+b)² = a² + b²」的千古迷思。",
+        "guide_html": "用正方形面積切四塊的幾何圖，徹底根除學生「(a+b)<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup>」的千古迷思。",
         "points_list": ["多項式除法：被除式 = 除式 × 商式 + 餘式（缺項記得補 0）。"],
         "pacing_tip": "資優班補充已知 a+b 與 ab 求 a²+b² = (a+b)² − 2ab。",
     },
@@ -257,14 +257,14 @@ JH_CURRICULUM = [
         "sort_order": 13, "badge_text": "觀念 13", "page_ref": "八上 Ch2", "min_d": 1.0, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 平方根、根式化簡與有理化</h1>
           <div class="board-sub">
-            <div><span class="cy">平方根</span>：a(&gt;0) 的平方根有<span class="red-mark-box">±√a</span> 兩個</div>
-            <div><span class="cy">根號值</span>：√(a²) ＝ <span class="red-underline">|a|</span>（開出來必 ≥ 0）</div>
-            <div><span class="cy">分母有理化</span>：同乘 √b 或共軛根式 (√a ± √b)</div>
+            <div><span class="cy">平方根</span>：a(&gt;0) 的平方根有<span class="red-mark-box">±<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">a</span></span></span> 兩個</div>
+            <div><span class="cy">根號值</span>：<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">a<sup>2</sup></span></span> ＝ <span class="red-underline">|a|</span>（開出來必 ≥ 0）</div>
+            <div><span class="cy">分母有理化</span>：同乘 <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">b</span></span> 或共軛根式 (√a ± <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">b</span></span>)</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>例 1：16 的平方根 = <span class="red-mark-box">±4</span>；√16 = <span class="red-mark-box">4</span></div>
-            <div>例 2：√50 = √(25×2) = <span class="cy">5√2</span></div>
-            <div>例 3：<span class="frac"><span class="num">1</span><span class="den">√3 − √2</span></span> = <span class="red-mark-box">√3 + √2</span></div>
+            <div>例 1：16 的平方根 = <span class="red-mark-box">±4</span>；<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">16</span></span> = <span class="red-mark-box">4</span></div>
+            <div>例 2：<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">50</span></span> = <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">25×2</span></span> = <span class="cy">5<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">2</span></span></span></div>
+            <div>例 3：<span class="frac"><span class="num">1</span><span class="den"><span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">3</span></span> − <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">2</span></span></span></span> = <span class="red-mark-box"><span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">3</span></span> + <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">2</span></span></span></div>
           </div>""",
         "footer_note_html": "* 速解：問「平方根」有正負兩個；看到「√」符號只取正的那個",
         "guide_html": "區分中文「9 的平方根（±3）」與符號「√9（3）」是本單元必考核心。",
@@ -277,7 +277,7 @@ JH_CURRICULUM = [
         "left_html": """<h1 class="board-title"># 畢氏定理與直角坐標距離</h1>
           <div class="board-sub">
             <div><span class="cy">直角三角形</span>：兩股平方和 ＝ 斜邊平方</div>
-            <div>&nbsp;&nbsp;<span class="red-mark-box">a² + b² ＝ c²</span>（c 為最長斜邊）</div>
+            <div>&nbsp;&nbsp;<span class="red-mark-box">a<sup>2</sup> + b<sup>2</sup> ＝ c<sup>2</sup></span>（c 為最長斜邊）</div>
             <div><span class="cy">必背畢氏數</span>：(3,4,5)、(5,12,13)、(7,24,25)、(8,15,17)</div>
           </div>""",
         "right_visual_html": """<svg viewBox="0 0 320 105" xmlns="http://www.w3.org/2000/svg">
@@ -290,7 +290,7 @@ JH_CURRICULUM = [
             <text x="235" y="68" text-anchor="middle" font-size="12" font-weight="800" fill="#B45309">√[(x₁−x₂)² + (y₁−y₂)²]</text>
           </svg>""",
         "footer_note_html": "* 速解：斜邊上的高 h ＝ (兩股乘積) ÷ 斜邊，即 ab / c",
-        "guide_html": "提醒「誰是斜邊（直角對面）」才能決定誰放 c，不要死背 x²+y²=z²。",
+        "guide_html": "提醒「誰是斜邊（直角對面）」才能決定誰放 c，不要死背 x<sup>2</sup>+y<sup>2</sup>=z<sup>2</sup>。",
         "points_list": ["45°-45°-90° 邊長比 1:1:√2；30°-60°-90° 邊長比 1:√3:2。"],
         "pacing_tip": "帶一題「長方體表面展開找螞蟻爬行最短路徑」。",
     },
@@ -300,12 +300,12 @@ JH_CURRICULUM = [
         "left_html": """<h1 class="board-title"># 因式分解三大步驟（提、公、十）</h1>
           <div class="board-sub">
             <div>① <span class="cy">提</span>：先提公因式（數字＋文字符號）</div>
-            <div>② <span class="cy">公</span>：套乘法公式（a²−b² 或完全平方式）</div>
+            <div>② <span class="cy">公</span>：套乘法公式（a<sup>2</sup>−b<sup>2</sup> 或完全平方式）</div>
             <div>③ <span class="cy">十</span>：<span class="red-mark-box">十字交乘法</span>（拆頭、拆尾、交叉湊中間）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>例：2x² − 10x + 12</div>
-            <div>① 先提 2：2(<span class="cy">x² − 5x + 6</span>)</div>
+            <div>例：2x<sup>2</sup> − 10x + 12</div>
+            <div>① 先提 2：2(<span class="cy">x<sup>2</sup> − 5x + 6</span>)</div>
             <div>② 十字交乘：(−2)+(−3) = −5，(−2)(−3)=6</div>
             <div>＝ <span class="red-mark-box">2(x − 2)(x − 3)</span></div>
           </div>""",
@@ -319,17 +319,17 @@ JH_CURRICULUM = [
         "sort_order": 16, "badge_text": "觀念 16", "page_ref": "八上 Ch4", "min_d": 1.0, "max_d": 5.0, "mins": 12,
         "left_html": """<h1 class="board-title"># 配方法、公式解與判別式</h1>
           <div class="board-sub">
-            <div><span class="cy">標準式</span>：ax² + bx + c = 0（a ≠ 0）</div>
-            <div><span class="cy">公式解</span>：x ＝ <span class="frac"><span class="num">−b ± √(b² − 4ac)</span><span class="den">2a</span></span></div>
-            <div><span class="cy">判別式 D = b²−4ac</span>：&gt;0 兩相異實根、=0 重根、&lt;0 無實根</div>
+            <div><span class="cy">標準式</span>：ax<sup>2</sup> + bx + c = 0（a ≠ 0）</div>
+            <div><span class="cy">公式解</span>：x ＝ <span class="frac"><span class="num">−b ± <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">b<sup>2</sup> − 4ac</span></span></span><span class="den">2a</span></span></div>
+            <div><span class="cy">判別式 D = b<sup>2</sup>−4ac</span>：&gt;0 兩相異實根、=0 重根、&lt;0 無實根</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>配方法：x² − 6x + 5 = 0</div>
-            <div>x² − 6x + <span class="cy">3²</span> = −5 + <span class="cy">3²</span></div>
-            <div>(x − 3)² = 4 → x − 3 = ±2 → <span class="red-mark-box">x = 5 或 1</span></div>
+            <div>配方法：x<sup>2</sup> − 6x + 5 = 0</div>
+            <div>x<sup>2</sup> − 6x + <span class="cy">3<sup>2</sup></span> = −5 + <span class="cy">3<sup>2</sup></span></div>
+            <div>(x − 3)<sup>2</sup> = 4 → x − 3 = ±2 → <span class="red-mark-box">x = 5 或 1</span></div>
           </div>""",
         "footer_note_html": "* 速解：能十字交乘就秒殺；不能分就用配方法（偶數一次項）或公式解",
-        "guide_html": "配方法口訣：「把 x² 係數化為 1，常數搬右邊，兩邊同加『一次項係數一半的平方』」。",
+        "guide_html": "配方法口訣：「把 x<sup>2</sup> 係數化為 1，常數搬右邊，兩邊同加『一次項係數一半的平方』」。",
         "points_list": ["提醒：兩邊不可隨便同除以未知數 x，會漏掉 x = 0 的根！"],
         "pacing_tip": "資優班補充韋達定理（兩根和 −b/a、兩根積 c/a）。",
     },
@@ -339,14 +339,14 @@ JH_CURRICULUM = [
         "sort_order": 17, "badge_text": "觀念 17", "page_ref": "八下 Ch1", "min_d": 1.0, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 等差數列與等差級數公式</h1>
           <div class="board-sub">
-            <div>① <span class="cy">第 n 項</span>：aₙ ＝ a₁ + (n − 1)d</div>
+            <div>① <span class="cy">第 n 項</span>：a<sub>n</sub> ＝ a<sub>1</sub> + (n − 1)d</div>
             <div>② <span class="cy">等差中項</span>：b ＝ (a + c) / 2</div>
-            <div>③ <span class="cy">前 n 項和</span>：Sₙ ＝ <span class="red-mark-box"><span class="frac"><span class="num">n(a₁ + aₙ)</span><span class="den">2</span></span></span> ＝ <span class="frac"><span class="num">n[2a₁+(n−1)d]</span><span class="den">2</span></span></div>
+            <div>③ <span class="cy">前 n 項和</span>：S<sub>n</sub> ＝ <span class="red-mark-box"><span class="frac"><span class="num">n(a<sub>1</sub> + a<sub>n</sub>)</span><span class="den">2</span></span></span> ＝ <span class="frac"><span class="num">n[2a<sub>1</sub>+(n−1)d]</span><span class="den">2</span></span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>例：3, 7, 11, …，求 a₁₀ 與 S₁₀？</div>
-            <div>d = 4 → a₁₀ = 3 + 9×4 = <span class="red-mark-box">39</span></div>
-            <div>S₁₀ = <span class="frac"><span class="num">10 × (3 + 39)</span><span class="den">2</span></span> = <span class="red-mark-box">210</span></div>
+            <div>例：3, 7, 11, …，求 a<sub>10</sub> 與 S<sub>10</sub>？</div>
+            <div>d = 4 → a<sub>10</sub> = 3 + 9×4 = <span class="red-mark-box">39</span></div>
+            <div>S<sub>10</sub> = <span class="frac"><span class="num">10 × (3 + 39)</span><span class="den">2</span></span> = <span class="red-mark-box">210</span></div>
           </div>""",
         "footer_note_html": "* 速解：奇數項的級數和 Sₙ ＝ 「項數 × 正中間項」！",
         "guide_html": "用梯形面積「(上底+下底)×高÷2」類比級數和公式，學生一輩子忘不掉。",
@@ -363,7 +363,7 @@ JH_CURRICULUM = [
             <div><span class="cy">常數函數</span>：f(x) = b（水平線）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>判斷：y² = x 不是函數（1 個 x 對 2 個 y）</div>
+            <div>判斷：y<sup>2</sup> = x 不是函數（1 個 x 對 2 個 y）</div>
             <div>鉛直線檢驗：畫鉛直線若交圖形<span class="cy">超過 1 點</span>，則非函數！</div>
             <div>求 f(x) = ax + b：代入兩點解聯立</div>
           </div>""",
@@ -444,7 +444,7 @@ JH_CURRICULUM = [
           <div class="board-sub">
             <div><span class="cy">相似判定</span>：<span class="red-mark-box">AA</span>（最常用）、SAS、SSS</div>
             <div><span class="cy">平行截比例</span>：DE // BC → AD:DB = AE:EC、AD:AB = DE:BC</div>
-            <div><span class="cy">面積比</span> ＝ <span class="red-underline">對應邊長的平方比</span>（k²）</div>
+            <div><span class="cy">面積比</span> ＝ <span class="red-underline">對應邊長的平方比</span>（k<sup>2</sup>）</div>
           </div>""",
         "right_visual_html": """<svg viewBox="0 0 320 105" xmlns="http://www.w3.org/2000/svg">
             <polygon points="105,12 40,92 170,92" fill="none" stroke="#111827" stroke-width="2.5"/>
@@ -509,9 +509,9 @@ JH_CURRICULUM = [
         "sort_order": 25, "badge_text": "觀念 25", "page_ref": "九下 Ch1", "min_d": 1.0, "max_d": 5.0, "mins": 12,
         "left_html": """<h1 class="board-title"># 二次函數圖形、頂點與極值</h1>
           <div class="board-sub">
-            <div><span class="cy">頂點式</span>：y ＝ a(x − h)² + k → 頂點 <span class="red-mark-box">(h, k)</span>、對稱軸 x = h</div>
+            <div><span class="cy">頂點式</span>：y ＝ a(x − h)<sup>2</sup> + k → 頂點 <span class="red-mark-box">(h, k)</span>、對稱軸 x = h</div>
             <div><span class="cy">a 的意義</span>：a &gt; 0 開口朝上（有<span class="red-underline">最小值 k</span>）；|a| 越大開口越小</div>
-            <div><span class="cy">一般式配方法</span>：y = ax² + bx + c → 頂點 x 坐標為 −b/(2a)</div>
+            <div><span class="cy">一般式配方法</span>：y = ax<sup>2</sup> + bx + c → 頂點 x 坐標為 −b/(2a)</div>
           </div>""",
         "right_visual_html": """<svg viewBox="0 0 320 110" xmlns="http://www.w3.org/2000/svg">
             <line x1="25" y1="88" x2="175" y2="88" stroke="#111827" stroke-width="1.5"/>
@@ -533,8 +533,8 @@ JH_CURRICULUM = [
         "sort_order": 26, "badge_text": "觀念 26", "page_ref": "九下 Ch2", "min_d": 1.0, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 四分位數、盒狀圖與機率</h1>
           <div class="board-sub">
-            <div><span class="cy">四分位數</span>：Q₁(25%)、Q₂(中位數 50%)、Q₃(75%)</div>
-            <div><span class="cy">四分位距 (IQR)</span> ＝ <span class="red-mark-box">Q₃ − Q₁</span>（中間 50% 集中度）</div>
+            <div><span class="cy">四分位數</span>：Q<sub>1</sub>(25%)、Q<sub>2</sub>(中位數 50%)、Q<sub>3</sub>(75%)</div>
+            <div><span class="cy">四分位距 (IQR)</span> ＝ <span class="red-mark-box">Q<sub>3</sub> − Q<sub>1</sub></span>（中間 50% 集中度）</div>
             <div><span class="cy">機率公式</span>：P(A) ＝ 符合事件數 ÷ 所有可能結果數（<span class="red-underline">0 ≤ P ≤ 1</span>）</div>
           </div>""",
         "right_visual_html": """<svg viewBox="0 0 320 95" xmlns="http://www.w3.org/2000/svg">

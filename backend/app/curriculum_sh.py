@@ -8,13 +8,13 @@ SH_CURRICULUM = [
         "sort_order": 29, "badge_text": "觀念 29", "page_ref": "高一上 Ch1", "min_d": 1.0, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 實數性質、算幾不等式與絕對值</h1>
           <div class="board-sub">
-            <div><span class="cy">算幾不等式</span>：a, b &gt; 0 → <span class="red-mark-box"><span class="frac"><span class="num">a+b</span><span class="den">2</span></span> ≥ √(ab)</span>（等號成立於 a=b）</div>
+            <div><span class="cy">算幾不等式</span>：a, b &gt; 0 → <span class="red-mark-box"><span class="frac"><span class="num">a+b</span><span class="den">2</span></span> ≥ <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">ab</span></span></span>（等號成立於 a=b）</div>
             <div><span class="cy">絕對值不等式</span>：|x − a| &lt; r → <span class="red-underline">a − r &lt; x &lt; a + r</span></div>
-            <div><span class="cy">雙重根號</span>：√[(a+b) ± 2√(ab)] = √a ± √b（a&gt;b）</div>
+            <div><span class="cy">雙重根號</span>：√[(a+b) ± 2<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">ab</span></span>] = √a ± √b（a&gt;b）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>例：x &gt; 0，求 x + <span class="frac"><span class="num">9</span><span class="den">x</span></span> 最小值？</div>
-            <div><span class="frac"><span class="num">x + 9/x</span><span class="den">2</span></span> ≥ √(x · <span class="frac"><span class="num">9</span><span class="den">x</span></span>) = 3 → 最小值 = <span class="red-mark-box">6</span></div>
+            <div><span class="frac"><span class="num">x + 9/x</span><span class="den">2</span></span> ≥ <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">x · <span class="frac"><span class="num">9</span><span class="den">x</span></span></span></span> = 3 → 最小值 = <span class="red-mark-box">6</span></div>
             <div>此時 x = 9/x → <span class="cy">x = 3</span></div>
           </div>""",
         "footer_note_html": "* 速解：絕對值分段討論找「折點」；算幾不等式必須檢查「正數」與「等號是否成立」",
@@ -27,14 +27,14 @@ SH_CURRICULUM = [
         "sort_order": 30, "badge_text": "觀念 30", "page_ref": "高一上 Ch2", "min_d": 1.0, "max_d": 5.0, "mins": 12,
         "left_html": """<h1 class="board-title"># 對數定義與常用對數律</h1>
           <div class="board-sub">
-            <div><span class="cy">互逆關係</span>：aˣ ＝ b ⇔ <span class="red-mark-box">logₐ b ＝ x</span>（a&gt;0, a≠1, b&gt;0）</div>
-            <div><span class="cy">對數加減</span>：logₐ(MN) = logₐM + logₐN；logₐ(M/N) = logₐM − logₐN</div>
-            <div><span class="cy">換底公式</span>：logₐb ＝ <span class="red-underline"><span class="frac"><span class="num">log b</span><span class="den">log a</span></span></span>；logₐⁿ bᵐ = <span class="frac"><span class="num">m</span><span class="den">n</span></span> logₐb</div>
+            <div><span class="cy">互逆關係</span>：a<sup>x</sup> ＝ b ⇔ <span class="red-mark-box">log<sub>a</sub> b ＝ x</span>（a&gt;0, a≠1, b&gt;0）</div>
+            <div><span class="cy">對數加減</span>：log<sub>a</sub>(MN) = log<sub>a</sub>M + log<sub>a</sub>N；log<sub>a</sub>(M/N) = log<sub>a</sub>M − log<sub>a</sub>N</div>
+            <div><span class="cy">換底公式</span>：log<sub>a</sub>b ＝ <span class="red-underline"><span class="frac"><span class="num">log b</span><span class="den">log a</span></span></span>；log<sub>a</sub><sup>n</sup> b<sup>m</sup> = <span class="frac"><span class="num">m</span><span class="den">n</span></span> log<sub>a</sub>b</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>常考首尾數應用：log₁₀ 2 ≈ <span class="cy">0.3010</span>，log₁₀ 3 ≈ <span class="cy">0.4771</span></div>
-            <div>問 2¹⁰⁰ 是幾位數？</div>
-            <div>log(2¹⁰⁰) = 100 × 0.3010 = <span class="cy">30.10</span></div>
+            <div>常考首尾數應用：log<sub>10</sub> 2 ≈ <span class="cy">0.3010</span>，log<sub>10</sub> 3 ≈ <span class="cy">0.4771</span></div>
+            <div>問 2<sup>100</sup> 是幾位數？</div>
+            <div>log(2<sup>100</sup>) = 100 × 0.3010 = <span class="cy">30.10</span></div>
             <div>首數 30 → 共 <span class="red-mark-box">31 位數</span>（最高位數字看 0.10 &lt; log 2 → 1）</div>
           </div>""",
         "footer_note_html": "* 速解：對數就是「次方」；看到底數不同先用換底公式或連鎖律相消",
@@ -47,14 +47,14 @@ SH_CURRICULUM = [
         "sort_order": 31, "badge_text": "觀念 31", "page_ref": "高一上 Ch3", "min_d": 1.0, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 直線斜率、點斜式與點到直線距離</h1>
           <div class="board-sub">
-            <div><span class="cy">斜率 m</span> ＝ <span class="frac"><span class="num">y₂ − y₁</span><span class="den">x₂ − x₁</span></span>；兩線平行 <span class="cy">m₁=m₂</span>；垂直 <span class="red-mark-box">m₁·m₂ = −1</span></div>
-            <div><span class="cy">點斜式</span>：過 (x₀, y₀) 斜率 m → y − y₀ = m(x − x₀)</div>
-            <div><span class="cy">點線距離</span>：d(P, L) ＝ <span class="red-underline"><span class="frac"><span class="num">|ax₀ + by₀ + c|</span><span class="den">√(a² + b²)</span></span></span></div>
+            <div><span class="cy">斜率 m</span> ＝ <span class="frac"><span class="num">y<sub>2</sub> − y<sub>1</sub></span><span class="den">x<sub>2</sub> − x<sub>1</sub></span></span>；兩線平行 <span class="cy">m<sub>1</sub>=m<sub>2</sub></span>；垂直 <span class="red-mark-box">m<sub>1</sub>·m<sub>2</sub> = −1</span></div>
+            <div><span class="cy">點斜式</span>：過 (x<sub>0</sub>, y<sub>0</sub>) 斜率 m → y − y<sub>0</sub> = m(x − x<sub>0</sub>)</div>
+            <div><span class="cy">點線距離</span>：d(P, L) ＝ <span class="red-underline"><span class="frac"><span class="num">|ax<sub>0</sub> + by<sub>0</sub> + c|</span><span class="den"><span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">a<sup>2</sup> + b<sup>2</sup></span></span></span></span></span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>設 L：3x + 4y − 5 = 0，與其平行直線設為 <span class="cy">3x + 4y + k = 0</span></div>
             <div>與其垂直直線設為 <span class="cy">4x − 3y + k = 0</span></div>
-            <div>兩平行線距離公式：<span class="red-mark-box"><span class="frac"><span class="num">|c₁ − c₂|</span><span class="den">√(a² + b²)</span></span></span></div>
+            <div>兩平行線距離公式：<span class="red-mark-box"><span class="frac"><span class="num">|c<sub>1</sub> − c<sub>2</sub>|</span><span class="den"><span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">a<sup>2</sup> + b<sup>2</sup></span></span></span></span></span></div>
           </div>""",
         "footer_note_html": "* 速解：已知對稱軸求對稱點，用「中點在線上」＋「連線斜率垂直」兩式聯立",
         "guide_html": "高一直線最核心技巧是「平行換常數、垂直係數交換加負號」，不需反覆重算斜率。",
@@ -66,7 +66,7 @@ SH_CURRICULUM = [
         "sort_order": 32, "badge_text": "觀念 32", "page_ref": "高一上 Ch3", "min_d": 1.0, "max_d": 5.0, "mins": 12,
         "left_html": """<h1 class="board-title"># 圓的方程式與線圓相切</h1>
           <div class="board-sub">
-            <div><span class="cy">標準式</span>：(x − h)² + (y − k)² ＝ r² → 圓心 (h, k)、半徑 r</div>
+            <div><span class="cy">標準式</span>：(x − h)<sup>2</sup> + (y − k)<sup>2</sup> ＝ r<sup>2</sup> → 圓心 (h, k)、半徑 r</div>
             <div><span class="cy">線圓關係</span>：比較 <span class="red-mark-box">圓心到直線距離 d</span> 與半徑 r</div>
             <div>&nbsp;&nbsp;d &lt; r 兩交點；d = r <span class="red-underline">相切</span>；d &gt; r 不相交</div>
           </div>""",
@@ -78,10 +78,10 @@ SH_CURRICULUM = [
             <text x="86" y="42" font-size="10" font-weight="800" fill="#B45309">d</text>
             <text x="116" y="46" font-size="10" font-weight="800">r</text>
             <text x="235" y="42" text-anchor="middle" font-size="12" font-weight="800">弦長公式：</text>
-            <text x="235" y="64" text-anchor="middle" font-size="12" font-weight="800" fill="#DC2626">2√(r² − d²)</text>
+            <text x="235" y="64" text-anchor="middle" font-size="12" font-weight="800" fill="#DC2626">2<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">r<sup>2</sup> − d<sup>2</sup></span></span></text>
           </svg>""",
         "footer_note_html": "* 速解：過圓上一點 (x₀, y₀) 求切線：直接「拆一半代入」→ (x₀−h)(x−h)+(y₀−k)(y−k)=r²",
-        "guide_html": "圓外一點求切線必有兩條，若用點斜式只算出一個斜率 m，另一條一定是鉛直線 x = x₀！",
+        "guide_html": "圓外一點求切線必有兩條，若用點斜式只算出一個斜率 m，另一條一定是鉛直線 x = x<sub>0</sub>！",
         "points_list": ["圓的一般式 x²+y²+dx+ey+f=0 需檢查配方法後 r² = (d²+e²−4f)/4 > 0。"],
         "pacing_tip": "常考題：圓上點到直線最近距離 = d − r、最遠距離 = d + r。",
     },
@@ -109,11 +109,11 @@ SH_CURRICULUM = [
         "sort_order": 34, "badge_text": "觀念 34", "page_ref": "高一上 Ch4", "min_d": 1.5, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 三次函數對稱中心與高次不等式</h1>
           <div class="board-sub">
-            <div><span class="cy">對稱中心配方</span>：f(x) = a(x−h)³ + p(x−h) + k → 中心 <span class="red-mark-box">(h, k)</span></div>
+            <div><span class="cy">對稱中心配方</span>：f(x) = a(x−h)<sup>3</sup> + p(x−h) + k → 中心 <span class="red-mark-box">(h, k)</span></div>
             <div><span class="cy">高次不等式</span>：分解因式 → 畫數線「<span class="red-underline">右正起頭、奇穿偶不穿</span>」</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>解：(x − 1)(x − 2)²(x − 4) ≤ 0</div>
+            <div>解：(x − 1)(x − 2)<sup>2</sup>(x − 4) ≤ 0</div>
             <div>根為 1, 2(偶次重根), 4</div>
             <div>穿針引線（2 處反彈）：<span class="red-mark-box">1 ≤ x ≤ 4</span>（含 x=2）</div>
             <div>分式不等式 <span class="frac"><span class="num">A</span><span class="den">B</span></span> ≥ 0 ⇔ <span class="cy">A·B ≥ 0 且 B ≠ 0</span></div>
@@ -129,17 +129,17 @@ SH_CURRICULUM = [
         "sort_order": 35, "badge_text": "觀念 35", "page_ref": "高一下 Ch1", "min_d": 1.0, "max_d": 5.0, "mins": 12,
         "left_html": """<h1 class="board-title"># Σ 級數公式、遞迴與數學歸納法</h1>
           <div class="board-sub">
-            <div>① <span class="cy">Σ k</span> = <span class="frac"><span class="num">n(n+1)</span><span class="den">2</span></span>；<span class="cy">Σ k²</span> = <span class="red-mark-box"><span class="frac"><span class="num">n(n+1)(2n+1)</span><span class="den">6</span></span></span></div>
-            <div>② <span class="cy">Σ k³</span> = [<span class="frac"><span class="num">n(n+1)</span><span class="den">2</span></span>]²</div>
+            <div>① <span class="cy">Σ k</span> = <span class="frac"><span class="num">n(n+1)</span><span class="den">2</span></span>；<span class="cy">Σ k<sup>2</sup></span> = <span class="red-mark-box"><span class="frac"><span class="num">n(n+1)(2n+1)</span><span class="den">6</span></span></span></div>
+            <div>② <span class="cy">Σ k<sup>3</sup></span> = [<span class="frac"><span class="num">n(n+1)</span><span class="den">2</span></span>]<sup>2</sup></div>
             <div>③ <span class="cy">數學歸納法</span>：驗 n=1 成立 → 設 n=k 成立 → 證 <span class="red-underline">n=k+1 成立</span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>遞迴求一般項（累加消去）：aₙ₊₁ = aₙ + 2n</div>
-            <div>aₙ − a₁ = Σ(k=1..n−1) 2k = n(n−1)</div>
-            <div>等比級數和 Sₙ = <span class="red-mark-box"><span class="frac"><span class="num">a₁(rⁿ − 1)</span><span class="den">r − 1</span></span></span>（r ≠ 1）</div>
+            <div>遞迴求一般項（累加消去）：a<sub>n+1</sub> = a<sub>n</sub> + 2n</div>
+            <div>a<sub>n</sub> − a<sub>1</sub> = <span class="op-stack"><span class="op-sup">n−1</span><span class="op-main">Σ</span><span class="op-sub">k=1</span></span> 2k = n(n−1)</div>
+            <div>等比級數和 S<sub>n</sub> = <span class="red-mark-box"><span class="frac"><span class="num">a<sub>1</sub>(r<sup>n</sup> − 1)</span><span class="den">r − 1</span></span></span>（r ≠ 1）</div>
           </div>""",
         "footer_note_html": "* 速解：由 Sₙ 求 aₙ：當 n ≥ 2 時 aₙ = Sₙ − Sₙ₋₁；n=1 時單獨驗算 a₁ = S₁",
-        "guide_html": "提醒學生背熟 Σk² 公式，並示範分項對消（1/[k(k+1)] = 1/k − 1/(k+1)）。",
+        "guide_html": "提醒學生背熟 Σk<sup>2</sup> 公式，並示範分項對消（1/[k(k+1)] = 1/k − 1/(k+1)）。",
         "points_list": ["複利公式：本利和 = 本金 × (1 + r)ⁿ。"],
         "pacing_tip": "可帶一題「aₙ₊₁ = 2aₙ + 3」特徵根平移成等比數列（進階）。",
     },
@@ -169,7 +169,7 @@ SH_CURRICULUM = [
           <div class="board-sub">
             <div><span class="cy">條件機率</span>：P(A | B) ＝ <span class="red-mark-box"><span class="frac"><span class="num">P(A ∩ B)</span><span class="den">P(B)</span></span></span>（樣本空間縮小成 B）</div>
             <div><span class="cy">獨立事件</span>：P(A ∩ B) ＝ <span class="red-underline">P(A) · P(B)</span></div>
-            <div><span class="cy">期望值</span>：E(X) ＝ Σ xᵢ · P(X = xᵢ)（具線性性質）</div>
+            <div><span class="cy">期望值</span>：E(X) ＝ Σ x<sub>i</sub> · P(X = x<sub>i</sub>)（具線性性質）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>貝氏定理（果推因）標準流程：</div>
@@ -192,8 +192,8 @@ SH_CURRICULUM = [
             <div><span class="cy">最小平方法迴歸直線</span>：必過 <span class="red-underline">(μ_x, μ_y)</span>，斜率 m = r · (σ_y / σ_x)</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>標準差計算快捷式：σ = √[ <span class="frac"><span class="num">Σxᵢ²</span><span class="den">n</span></span> − μ² ]</div>
-            <div>標準化數據 zᵢ = <span class="frac"><span class="num">xᵢ − μ</span><span class="den">σ</span></span> → 新平均 0、新標準差 1</div>
+            <div>標準差計算快捷式：σ = <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body"><span class="frac"><span class="num">Σx<sub>i</sub><sup>2</sup></span><span class="den">n</span></span> − μ<sup>2</sup></span></span></div>
+            <div>標準化數據 z<sub>i</sub> = <span class="frac"><span class="num">x<sub>i</sub> − μ</span><span class="den">σ</span></span> → 新平均 0、新標準差 1</div>
             <div>r 不受正向伸縮平移影響（若 a, c 異號則 r 變號）</div>
           </div>""",
         "footer_note_html": "* 速解：迴歸直線點斜式 y − μ_y = r(σ_y/σ_x)(x − μ_x)，必過兩平均數交點！",
@@ -208,12 +208,12 @@ SH_CURRICULUM = [
           <div class="board-sub">
             <div><span class="cy">象限正負</span>：一全正、二 sin、三 tan、四 cos（「才」）</div>
             <div><span class="cy">正弦定理</span>：<span class="frac"><span class="num">a</span><span class="den">sinA</span></span> = <span class="frac"><span class="num">b</span><span class="den">sinB</span></span> = <span class="frac"><span class="num">c</span><span class="den">sinC</span></span> = <span class="red-mark-box">2R</span></div>
-            <div><span class="cy">餘弦定理</span>：<span class="red-underline">c² = a² + b² − 2ab cosC</span></div>
+            <div><span class="cy">餘弦定理</span>：<span class="red-underline">c<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup> − 2ab cosC</span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>三角轉換口訣：<span class="cy">奇變偶不變，正負看象限</span></div>
             <div>面積公式：△ = <span class="red-mark-box">1/2 ab sinC</span></div>
-            <div>cosC = <span class="frac"><span class="num">a² + b² − c²</span><span class="den">2ab</span></span>（三邊求角度！）</div>
+            <div>cosC = <span class="frac"><span class="num">a<sup>2</sup> + b<sup>2</sup> − c<sup>2</sup></span><span class="den">2ab</span></span>（三邊求角度！）</div>
           </div>""",
         "footer_note_html": "* 速解：已知「兩角一邊」或「外接圓」用正弦；已知「三邊」或「兩邊一夾角」用餘弦",
         "guide_html": "把廣義角座標定義（sin=y/r, cos=x/r）講清楚，學生就不會忘記 90°, 180° 的三角比數值。",
@@ -227,7 +227,7 @@ SH_CURRICULUM = [
         "left_html": """<h1 class="board-title"># 弧度制、扇形與三角函數圖形</h1>
           <div class="board-sub">
             <div><span class="cy">弧度換算</span>：π 弧度 ＝ <span class="red-mark-box">180°</span>（1 弧度 ≈ 57.3°）</div>
-            <div><span class="cy">扇形公式</span>：弧長 s = rθ；面積 A = <span class="red-underline">1/2 r²θ = 1/2 rs</span></div>
+            <div><span class="cy">扇形公式</span>：弧長 s = rθ；面積 A = <span class="red-underline">1/2 r<sup>2</sup>θ = 1/2 rs</span></div>
             <div><span class="cy">週期伸縮</span>：y = A sin(Bx + C) + D → 週期 <span class="cy">2π / |B|</span></div>
           </div>""",
         "right_visual_html": """<svg viewBox="0 0 320 95" xmlns="http://www.w3.org/2000/svg">
@@ -249,12 +249,12 @@ SH_CURRICULUM = [
           <div class="board-sub">
             <div><span class="cy">和角公式</span>：sin(α±β) = sinαcosβ ± cosαsinβ</div>
             <div>&nbsp;&nbsp;cos(α±β) = cosαcosβ ∓ sinαsinβ</div>
-            <div><span class="cy">二倍角</span>：cos2θ = 2cos²θ − 1 = 1 − 2sin²θ</div>
-            <div><span class="cy">疊合極值</span>：a sinθ + b cosθ ＝ <span class="red-mark-box">√(a²+b²) sin(θ+φ)</span></div>
+            <div><span class="cy">二倍角</span>：cos2θ = 2cos<sup>2</sup>θ − 1 = 1 − 2sin<sup>2</sup>θ</div>
+            <div><span class="cy">疊合極值</span>：a sinθ + b cosθ ＝ <span class="red-mark-box"><span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">a<sup>2</sup>+b<sup>2</sup></span></span> sin(θ+φ)</span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>例：求 y = 3 sin x + 4 cos x + 2 的最大值？</div>
-            <div>振幅 = √(3² + 4²) = <span class="cy">5</span></div>
+            <div>振幅 = <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">3<sup>2</sup> + 4<sup>2</sup></span></span> = <span class="cy">5</span></div>
             <div>最大値 = 5 + 2 = <span class="red-mark-box">7</span>；最小值 = −5 + 2 = <span class="red-mark-box">−3</span></div>
           </div>""",
         "footer_note_html": "* 速解：降次公式 sin²θ = (1−cos2θ)/2、cos²θ = (1+cos2θ)/2（微積分必用）",
@@ -269,11 +269,11 @@ SH_CURRICULUM = [
           <div class="board-sub">
             <div><span class="cy">底數 a &gt; 1</span>：嚴格遞增（a 越大越陡）</div>
             <div><span class="cy">0 &lt; a &lt; 1</span>：嚴格遞減（解不等式時<span class="red-mark-box">方向要反轉</span>！）</div>
-            <div><span class="cy">凹向性</span>：y = aˣ 凹向上；y = logₐx (a&gt;1) 凹向下</div>
+            <div><span class="cy">凹向性</span>：y = a<sup>x</sup> 凹向上；y = log<sub>a</sub>x (a&gt;1) 凹向下</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>解 (0.5)ˣ &gt; (0.5)³：因底數 0.5 &lt; 1 → <span class="red-mark-box">x &lt; 3</span></div>
-            <div>解 log₂(x−1) &lt; 3：先顧真數 <span class="cy">x − 1 &gt; 0</span> 且 x − 1 &lt; 8</div>
+            <div>解 (0.5)<sup>x</sup> &gt; (0.5)<sup>3</sup>：因底數 0.5 &lt; 1 → <span class="red-mark-box">x &lt; 3</span></div>
+            <div>解 log<sub>2</sub>(x−1) &lt; 3：先顧真數 <span class="cy">x − 1 &gt; 0</span> 且 x − 1 &lt; 8</div>
             <div>合併得 <span class="red-mark-box">1 &lt; x &lt; 9</span></div>
           </div>""",
         "footer_note_html": "* 速解：解對數不等式「第一步永遠先寫真數 > 0」，最後再交集！",
@@ -286,17 +286,17 @@ SH_CURRICULUM = [
         "sort_order": 43, "badge_text": "觀念 43", "page_ref": "高二上 Ch3", "min_d": 1.2, "max_d": 5.0, "mins": 12,
         "left_html": """<h1 class="board-title"># 平面向量線性組合、內積與柯西</h1>
           <div class="board-sub">
-            <div><span class="cy">內積定義</span>：u·v = |u||v|cosθ ＝ <span class="red-mark-box">x₁x₂ + y₁y₂</span></div>
+            <div><span class="cy">內積定義</span>：u·v = |u||v|cosθ ＝ <span class="red-mark-box">x<sub>1</sub>x<sub>2</sub> + y<sub>1</sub>y<sub>2</sub></span></div>
             <div><span class="cy">垂直判定</span>：u ⊥ v ⇔ <span class="red-underline">u·v = 0</span></div>
-            <div><span class="cy">柯西不等式</span>：(a₁²+a₂²)(b₁²+b₂²) ≥ <span class="red-mark-box">(a₁b₁+a₂b₂)²</span></div>
+            <div><span class="cy">柯西不等式</span>：(a<sub>1</sub><sup>2</sup>+a<sub>2</sub><sup>2</sup>)(b<sub>1</sub><sup>2</sup>+b<sub>2</sub><sup>2</sup>) ≥ <span class="red-mark-box">(a<sub>1</sub>b<sub>1</sub>+a<sub>2</sub>b<sub>2</sub>)<sup>2</sup></span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>三點共線性質：OP = αOA + βOB 且 <span class="cy">α + β = 1</span></div>
-            <div>投影量 = <span class="frac"><span class="num">u·v</span><span class="den">|v|</span></span>；正射影 = <span class="frac"><span class="num">u·v</span><span class="den">|v|²</span></span> v</div>
-            <div>三角形面積 = <span class="red-mark-box">1/2 √(|u|²|v|² − (u·v)²)</span> = 1/2 |x₁y₂−x₂y₁|</div>
+            <div>投影量 = <span class="frac"><span class="num">u·v</span><span class="den">|v|</span></span>；正射影 = <span class="frac"><span class="num">u·v</span><span class="den">|v|<sup>2</sup></span></span> v</div>
+            <div>三角形面積 = <span class="red-mark-box">1/2 <span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">|u|<sup>2</sup>|v|<sup>2</sup> − (u·v)<sup>2</sup></span></span></span> = 1/2 |x<sub>1</sub>y<sub>2</sub>−x<sub>2</sub>y<sub>1</sub>|</div>
           </div>""",
         "footer_note_html": "* 速解：向量拆解「頭尾相接（AB = OB − OA）」，看到平方求極值用柯西",
-        "guide_html": "平面向量是連結幾何與線性代數的關鍵，特別強調正射影公式不要背錯分母（是 |v|²）。",
+        "guide_html": "平面向量是連結幾何與線性代數的關鍵，特別強調正射影公式不要背錯分母（是 |v|<sup>2</sup>）。",
         "points_list": ["若 α ≥ 0, β ≥ 0 且 α + β ≤ 1，點 P 落在 △OAB 內部及邊界。"],
         "pacing_tip": "數A 必考：線性組合在平行四邊形／三角形內的區域面積計算。",
     },
@@ -305,14 +305,14 @@ SH_CURRICULUM = [
         "sort_order": 44, "badge_text": "觀念 44", "page_ref": "高二上 Ch3", "min_d": 1.5, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 二階行列式與克拉瑪公式</h1>
           <div class="board-sub">
-            <div><span class="cy">二階行列式</span>：|a b; c d| ＝ <span class="red-mark-box">ad − bc</span></div>
+            <div><span class="cy">二階行列式</span>：<span class="det"><span>a</span><span>b</span><span>c</span><span>d</span></span> ＝ <span class="red-mark-box">ad − bc</span></div>
             <div><span class="cy">幾何意義</span>：兩向量張成的平行四邊形「有向面積」</div>
-            <div><span class="cy">克拉瑪公式</span>：x = Δₓ / Δ，y = Δ_y / Δ（當 <span class="red-underline">Δ ≠ 0</span> 唯一解）</div>
+            <div><span class="cy">克拉瑪公式</span>：x = Δ<sub>x</sub> / Δ，y = Δ_y / Δ（當 <span class="red-underline">Δ ≠ 0</span> 唯一解）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>當 Δ = 0 時的兩線關係：</div>
-            <div>① Δₓ = Δ_y = 0 → 兩線<span class="cy">重合</span>（無限多解，須驗係數比）</div>
-            <div>② Δₓ 或 Δ_y ≠ 0 → 兩線<span class="red-mark-box">平行</span>（無解）</div>
+            <div>① Δ<sub>x</sub> = Δ_y = 0 → 兩線<span class="cy">重合</span>（無限多解，須驗係數比）</div>
+            <div>② Δ<sub>x</sub> 或 Δ_y ≠ 0 → 兩線<span class="red-mark-box">平行</span>（無解）</div>
           </div>""",
         "footer_note_html": "* 速解：Δ = 0 且 Δₓ = 0 不保證一定無限多解（三維時可能平行），二維直接比係數最穩",
         "guide_html": "將聯立方程式的解與平行四邊形面積結合，為下學期矩陣與三階行列式鋪路。",
@@ -355,8 +355,8 @@ SH_CURRICULUM = [
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>外積算式（寫兩遍掐頭去尾交叉相減）：</div>
-            <div>u = (a₁, a₂, a₃), v = (b₁, b₂, b₃)</div>
-            <div>u × v = (a₂b₃−a₃b₂, a₃b₁−a₁b₃, a₁b₂−a₂b₁)</div>
+            <div>u = (a<sub>1</sub>, a<sub>2</sub>, a<sub>3</sub>), v = (b<sub>1</sub>, b<sub>2</sub>, b<sub>3</sub>)</div>
+            <div>u × v = (a<sub>2</sub>b<sub>3</sub>−a<sub>3</sub>b<sub>2</sub>, a<sub>3</sub>b<sub>1</sub>−a<sub>1</sub>b<sub>3</sub>, a<sub>1</sub>b<sub>2</sub>−a<sub>2</sub>b<sub>1</sub>)</div>
             <div>三角形面積 = <span class="cy">1/2 |u × v|</span></div>
           </div>""",
         "footer_note_html": "* 速解：三向量共平面 ⇔ 三階行列式值 = 0（平行六面體體積為 0）",
@@ -370,11 +370,11 @@ SH_CURRICULUM = [
         "left_html": """<h1 class="board-title"># 空間平面法向量與直線參數式</h1>
           <div class="board-sub">
             <div><span class="cy">平面方程式</span>：法向量 n=(a,b,c) → ax + by + cz = d</div>
-            <div><span class="cy">直線參數式</span>：過 (x₀,y₀,z₀) 方向向量 v=(l,m,n)</div>
-            <div>&nbsp;&nbsp;x = x₀ + lt, y = y₀ + mt, z = z₀ + nt（<span class="red-mark-box">t ∈ ℝ</span>）</div>
+            <div><span class="cy">直線參數式</span>：過 (x<sub>0</sub>,y<sub>0</sub>,z<sub>0</sub>) 方向向量 v=(l,m,n)</div>
+            <div>&nbsp;&nbsp;x = x<sub>0</sub> + lt, y = y<sub>0</sub> + mt, z = z<sub>0</sub> + nt（<span class="red-mark-box">t ∈ ℝ</span>）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>點到平面距離：<span class="red-mark-box"><span class="frac"><span class="num">|ax₀ + by₀ + cz₀ − d|</span><span class="den">√(a² + b² + c²)</span></span></span></div>
+            <div>點到平面距離：<span class="red-mark-box"><span class="frac"><span class="num">|ax<sub>0</sub> + by<sub>0</sub> + cz<sub>0</sub> − d|</span><span class="den">√(a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup>)</span></span></span></div>
             <div>求線與面交點：將直線<span class="cy">參數式代入平面</span>解 t</div>
             <div>求點在平面投影點：設過該點、以 n 為方向之參數式</div>
           </div>""",
@@ -389,13 +389,13 @@ SH_CURRICULUM = [
         "left_html": """<h1 class="board-title"># 矩陣乘法、二階反方陣與轉移矩陣</h1>
           <div class="board-sub">
             <div><span class="cy">矩陣乘法</span>：(m×n) · (n×p) = (m×p)，<span class="red-underline">AB ≠ BA</span>（無交換律）</div>
-            <div><span class="cy">二階反方陣</span>：A⁻¹ = <span class="red-mark-box"><span class="frac"><span class="num">1</span><span class="den">ad−bc</span></span> [d −b; −c a]</span>（主對調、副變號）</div>
+            <div><span class="cy">二階反方陣</span>：A<sup>−1</sup> = <span class="red-mark-box"><span class="frac"><span class="num">1</span><span class="den">ad−bc</span></span> <span class="mat"><span>d</span><span>−b</span><span>−c</span><span>a</span></span></span>（主對調、副變號）</div>
             <div><span class="cy">轉移矩陣</span>：各行元素 ≥ 0 且<span class="cy">每行總和 = 1</span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>轉移矩陣穩定態：<span class="red-mark-box">M · X = X</span>（且元素和 = 1）</div>
             <div>幾何意義：det(A) 為平面線性變換後的<span class="cy">面積伸縮倍率</span></div>
-            <div>旋轉矩陣 R(θ) = [cosθ −sinθ; sinθ cosθ]</div>
+            <div>旋轉矩陣 R(θ) = <span class="mat"><span>cosθ</span><span>−sinθ</span><span>sinθ</span><span>cosθ</span></span></div>
           </div>""",
         "footer_note_html": "* 速解：鏡射矩陣與旋轉矩陣差別在行列式值：旋轉 det=+1；鏡射 det=−1",
         "guide_html": "數A/數B 共同必考「馬可夫轉移矩陣穩定態」，提醒題意表格轉矩陣時「從哪裡(行) 到 哪裡(列)」不要轉置錯。",
@@ -408,11 +408,11 @@ SH_CURRICULUM = [
         "left_html": """<h1 class="board-title"># 拋物線、橢圓與雙曲線定義</h1>
           <div class="board-sub">
             <div>① <span class="cy">拋物線</span>：到焦點 F 與準線 L <span class="red-mark-box">等距</span>（PF = d(P, L)）</div>
-            <div>② <span class="cy">橢圓</span>：到兩焦點距離<span class="red-underline">和 = 2a</span>（a² = b² + c²）</div>
-            <div>③ <span class="cy">雙曲線</span>：到兩焦點距離<span class="red-underline">差絕對值 = 2a</span>（c² = a² + b²）</div>
+            <div>② <span class="cy">橢圓</span>：到兩焦點距離<span class="red-underline">和 = 2a</span>（a<sup>2</sup> = b<sup>2</sup> + c<sup>2</sup>）</div>
+            <div>③ <span class="cy">雙曲線</span>：到兩焦點距離<span class="red-underline">差絕對值 = 2a</span>（c<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup>）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>橢圓正焦弦長 ＝ <span class="cy">2b² / a</span>（a 最大）</div>
+            <div>橢圓正焦弦長 ＝ <span class="cy">2b<sup>2</sup> / a</span>（a 最大）</div>
             <div>雙曲線漸近線：將右邊 1 改成 <span class="red-mark-box">0</span> 因式分解！</div>
             <div>離心率 e = c / a：橢圓 &lt; 1、拋物 = 1、雙曲 &gt; 1</div>
           </div>""",
@@ -427,13 +427,13 @@ SH_CURRICULUM = [
         "sort_order": 50, "badge_text": "觀念 50", "page_ref": "選修上 Ch1", "min_d": 2.0, "max_d": 5.0, "mins": 12,
         "left_html": """<h1 class="board-title"># 數列極限、夾擠定理與函數連續</h1>
           <div class="board-sub">
-            <div><span class="cy">無窮等比級數收斂</span>：−1 &lt; r &lt; 1 → 和 S ＝ <span class="red-mark-box"><span class="frac"><span class="num">a₁</span><span class="den">1 − r</span></span></span></div>
-            <div><span class="cy">夾擠定理</span>：aₙ ≤ bₙ ≤ cₙ 且 lim aₙ = lim cₙ = L → lim bₙ = L</div>
+            <div><span class="cy">無窮等比級數收斂</span>：−1 &lt; r &lt; 1 → 和 S ＝ <span class="red-mark-box"><span class="frac"><span class="num">a<sub>1</sub></span><span class="den">1 − r</span></span></span></div>
+            <div><span class="cy">夾擠定理</span>：a<sub>n</sub> ≤ b<sub>n</sub> ≤ c<sub>n</sub> 且 lim a<sub>n</sub> = lim c<sub>n</sub> = L → lim b<sub>n</sub> = L</div>
             <div><span class="cy">函數連續</span>：左極限 ＝ 右極限 ＝ <span class="red-underline">f(a) 函數值</span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>分式極限（∞/∞ 型）看分子分母<span class="cy">最高次方</span>：</div>
-            <div>lim(n→∞) <span class="frac"><span class="num">3n² + 5n</span><span class="den">2n² − 1</span></span> ＝ <span class="red-mark-box"><span class="frac"><span class="num">3</span><span class="den">2</span></span></span></div>
+            <div><span class="op-stack"><span class="op-main">lim</span><span class="op-sub">n→∞</span></span> <span class="frac"><span class="num">3n<sup>2</sup> + 5n</span><span class="den">2n<sup>2</sup> − 1</span></span> ＝ <span class="red-mark-box"><span class="frac"><span class="num">3</span><span class="den">2</span></span></span></div>
             <div>中間值定理：f(a)·f(b) &lt; 0 且連續 → (a,b) 內至少一實根</div>
           </div>""",
         "footer_note_html": "* 速解：0/0 型極限先「因式分解約掉 0 因子」或「分子有理化」",
@@ -446,13 +446,13 @@ SH_CURRICULUM = [
         "sort_order": 51, "badge_text": "觀念 51", "page_ref": "選修上 Ch2", "min_d": 2.0, "max_d": 5.0, "mins": 12,
         "left_html": """<h1 class="board-title"># 導數定義、切線斜率與微分公式</h1>
           <div class="board-sub">
-            <div><span class="cy">導數定義</span>：f'(a) = lim(x→a) <span class="frac"><span class="num">f(x) − f(a)</span><span class="den">x − a</span></span>（即切線斜率）</div>
-            <div><span class="cy">冪次微分</span>：(xⁿ)' ＝ <span class="red-mark-box">n · xⁿ⁻¹</span></div>
+            <div><span class="cy">導數定義</span>：f'(a) = <span class="op-stack"><span class="op-main">lim</span><span class="op-sub">x→a</span></span> <span class="frac"><span class="num">f(x) − f(a)</span><span class="den">x − a</span></span>（即切線斜率）</div>
+            <div><span class="cy">冪次微分</span>：(x<sup>n</sup>)' ＝ <span class="red-mark-box">n · x<sup>n−1</sup></span></div>
             <div><span class="cy">乘法／連鎖律</span>：(fg)' = f'g + fg'；[f(g(x))]' = <span class="red-underline">f'(g(x))·g'(x)</span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>例：求 f(x) = (2x + 1)³ 在 x = 1 的切線斜率？</div>
-            <div>f'(x) = 3(2x + 1)² · <span class="cy">2</span> = 6(2x + 1)²</div>
+            <div>例：求 f(x) = (2x + 1)<sup>3</sup> 在 x = 1 的切線斜率？</div>
+            <div>f'(x) = 3(2x + 1)<sup>2</sup> · <span class="cy">2</span> = 6(2x + 1)<sup>2</sup></div>
             <div>f'(1) = 6 × 9 = <span class="red-mark-box">54</span></div>
           </div>""",
         "footer_note_html": "* 速解：過「曲線外一點」求切線，先設「切點為 (t, f(t))」再用兩點斜率等於 f'(t)！",
@@ -485,14 +485,14 @@ SH_CURRICULUM = [
         "sort_order": 53, "badge_text": "觀念 53", "page_ref": "選修上 Ch3", "min_d": 2.2, "max_d": 5.0, "mins": 12,
         "left_html": """<h1 class="board-title"># 定積分、微積分基本定理與面積</h1>
           <div class="board-sub">
-            <div><span class="cy">反導函數</span>：∫ xⁿ dx ＝ <span class="red-mark-box"><span class="frac"><span class="num">xⁿ⁺¹</span><span class="den">n+1</span></span> + C</span>（n ≠ −1）</div>
-            <div><span class="cy">微積分基本定理</span>：∫ₐᵇ f(x)dx ＝ <span class="red-underline">F(b) − F(a)</span></div>
-            <div><span class="cy">兩曲線間面積</span>：∫ₐᵇ |f(x) − g(x)| dx（上減下）</div>
+            <div><span class="cy">反導函數</span>：∫ x<sup>n</sup> dx ＝ <span class="red-mark-box"><span class="frac"><span class="num">x<sup>n+1</sup></span><span class="den">n+1</span></span> + C</span>（n ≠ −1）</div>
+            <div><span class="cy">微積分基本定理</span>：<span class="op-stack"><span class="op-sup">b</span><span class="op-main">∫</span><span class="op-sub">a</span></span> f(x)dx ＝ <span class="red-underline">F(b) − F(a)</span></div>
+            <div><span class="cy">兩曲線間面積</span>：<span class="op-stack"><span class="op-sup">b</span><span class="op-main">∫</span><span class="op-sub">a</span></span> |f(x) − g(x)| dx（上減下）</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>黎曼和轉積分：lim(n→∞) <span class="frac"><span class="num">1</span><span class="den">n</span></span> Σ f(<span class="frac"><span class="num">k</span><span class="den">n</span></span>) ＝ <span class="red-mark-box">∫₀¹ f(x) dx</span></div>
-            <div>繞 x 軸旋轉體體積：V = <span class="cy">π ∫ₐᵇ [f(x)]² dx</span></div>
-            <div>拋物線與直線所圍面積速解：<span class="red-mark-box"><span class="frac"><span class="num">|a|</span><span class="den">6</span></span> (β − α)³</span></div>
+            <div>黎曼和轉積分：<span class="op-stack"><span class="op-main">lim</span><span class="op-sub">n→∞</span></span> <span class="frac"><span class="num">1</span><span class="den">n</span></span> Σ f(<span class="frac"><span class="num">k</span><span class="den">n</span></span>) ＝ <span class="red-mark-box"><span class="op-stack"><span class="op-sup">1</span><span class="op-main">∫</span><span class="op-sub">0</span></span> f(x) dx</span></div>
+            <div>繞 x 軸旋轉體體積：V = <span class="cy">π <span class="op-stack"><span class="op-sup">b</span><span class="op-main">∫</span><span class="op-sub">a</span></span> [f(x)]<sup>2</sup> dx</span></div>
+            <div>拋物線與直線所圍面積速解：<span class="red-mark-box"><span class="frac"><span class="num">|a|</span><span class="den">6</span></span> (β − α)<sup>3</sup></span></div>
           </div>""",
         "footer_note_html": "* 速解：求「面積」遇到圖形跑到 x 軸下方時，必須分段加負號（積分可正可負，面積恆正）",
         "guide_html": "黎曼和極限與定積分轉換是分科測驗高頻大題，務必示範如何抓出 1/n (dx) 與 k/n (x)。",
@@ -506,12 +506,12 @@ SH_CURRICULUM = [
           <div class="board-sub">
             <div><span class="cy">複數極式</span>：z = r(cosθ + i sinθ)（r = |z|）</div>
             <div><span class="cy">乘除幾何意義</span>：長度相乘除、輻角<span class="red-mark-box">相加減</span></div>
-            <div><span class="cy">棣美弗定理</span>：[r(cosθ + i sinθ)]ⁿ = <span class="red-underline">rⁿ(cos nθ + i sin nθ)</span></div>
+            <div><span class="cy">棣美弗定理</span>：[r(cosθ + i sinθ)]<sup>n</sup> = <span class="red-underline">r<sup>n</sup>(cos nθ + i sin nθ)</span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
             <div>1 的 n 次方根（單位圓上正 n 邊形頂點）：</div>
-            <div>ωₖ = cos(<span class="frac"><span class="num">2kπ</span><span class="den">n</span></span>) + i sin(<span class="frac"><span class="num">2kπ</span><span class="den">n</span></span>)</div>
-            <div>當 n=3：1 + ω + ω² = <span class="red-mark-box">0</span> 且 ω³ = <span class="red-mark-box">1</span></div>
+            <div>ω<sub>k</sub> = cos(<span class="frac"><span class="num">2kπ</span><span class="den">n</span></span>) + i sin(<span class="frac"><span class="num">2kπ</span><span class="den">n</span></span>)</div>
+            <div>當 n=3：1 + ω + ω<sup>2</sup> = <span class="red-mark-box">0</span> 且 ω<sup>3</sup> = <span class="red-mark-box">1</span></div>
           </div>""",
         "footer_note_html": "* 速解：複數乘法 z₁·z₂ 就是「把 z₁ 逆時針旋轉 θ₂ 並伸縮 |z₂| 倍」",
         "guide_html": "用旋轉伸縮的幾何直覺教複數極式，並提醒實係數多項式方程式「虛根必成對共軛」。",
@@ -523,13 +523,13 @@ SH_CURRICULUM = [
         "sort_order": 55, "badge_text": "觀念 55", "page_ref": "選修下 Ch2", "min_d": 2.0, "max_d": 5.0, "mins": 10,
         "left_html": """<h1 class="board-title"># 二項分布、常態分布與信賴區間</h1>
           <div class="board-sub">
-            <div><span class="cy">二項分布 B(n, p)</span>：期望值 E(X) = <span class="red-mark-box">np</span>；標準差 σ = <span class="red-underline">√[np(1−p)]</span></div>
+            <div><span class="cy">二項分布 B(n, p)</span>：期望值 E(X) = <span class="red-mark-box">np</span>；標準差 σ = <span class="red-underline"><span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">np(1−p)</span></span></span></div>
             <div><span class="cy">常態分布 68-95-99.7</span>：±1σ(68%)、±2σ(95%)、±3σ(99.7%)</div>
-            <div><span class="cy">95% 信賴區間</span>：p̂ ± <span class="red-mark-box">2√[p̂(1−p̂)/n]</span></div>
+            <div><span class="cy">95% 信賴區間</span>：p̂ ± <span class="red-mark-box">2<span class="sqrt"><span class="sqrt-sign">√</span><span class="sqrt-body">p̂(1−p̂)/n</span></span></span></div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>變異數計算公式：Var(X) = E(X²) − [E(X)]²</div>
-            <div>線性變換：Var(aX + b) = <span class="cy">a² Var(X)</span></div>
+            <div>變異數計算公式：Var(X) = E(X<sup>2</sup>) − [E(X)]<sup>2</sup></div>
+            <div>線性變換：Var(aX + b) = <span class="cy">a<sup>2</sup> Var(X)</span></div>
             <div>若想把誤差界線縮小為 1/2，樣本數 n 需變為 <span class="red-mark-box">4 倍</span>！</div>
           </div>""",
         "footer_note_html": "* 速解：「95% 信賴區間」不是母體比例有 95% 機率落在此區間，而是「抽樣 100 次約有 95 個區間包含 p」",
