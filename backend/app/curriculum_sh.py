@@ -31,12 +31,17 @@ SH_CURRICULUM = [
             <div><span class="cy">對數加減</span>：log<sub>a</sub>(MN) = log<sub>a</sub>M + log<sub>a</sub>N；log<sub>a</sub>(M/N) = log<sub>a</sub>M − log<sub>a</sub>N</div>
             <div><span class="cy">換底公式</span>：log<sub>a</sub>b ＝ <span class="red-underline"><span class="frac"><span class="num">log b</span><span class="den">log a</span></span></span>；log<sub>a</sub><sup>n</sup> b<sup>m</sup> = <span class="frac"><span class="num">m</span><span class="den">n</span></span> log<sub>a</sub>b</div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>常考首尾數應用：log<sub>10</sub> 2 ≈ <span class="cy">0.3010</span>，log<sub>10</sub> 3 ≈ <span class="cy">0.4771</span></div>
-            <div>問 2<sup>100</sup> 是幾位數？</div>
-            <div>log(2<sup>100</sup>) = 100 × 0.3010 = <span class="cy">30.10</span></div>
-            <div>首數 30 → 共 <span class="red-mark-box">31 位數</span>（最高位數字看 0.10 &lt; log 2 → 1）</div>
-          </div>""",
+        "right_visual_html": """<svg viewBox="0 0 320 76" xmlns="http://www.w3.org/2000/svg">
+            <line x1="25" y1="58" x2="145" y2="58" stroke="#111827" stroke-width="1.5"/>
+            <line x1="55" y1="68" x2="55" y2="8" stroke="#111827" stroke-width="1.5"/>
+            <line x1="35" y1="68" x2="130" y2="10" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <path d="M 30 53 Q 65 50 92 12" fill="none" stroke="#DC2626" stroke-width="2"/>
+            <path d="M 62 68 Q 68 38 132 24" fill="none" stroke="#B45309" stroke-width="2"/>
+            <text x="102" y="16" font-size="10" font-weight="800" fill="#DC2626">y=aˣ</text>
+            <text x="128" y="38" font-size="10" font-weight="800" fill="#B45309">y=logₐx</text>
+            <text x="235" y="28" text-anchor="middle" font-size="11" font-weight="800">log 2≈0.3010, log 3≈0.4771</text>
+            <text x="235" y="48" text-anchor="middle" font-size="11" font-weight="800" fill="#DC2626">2¹⁰⁰ → log=30.10 → 31位數</text>
+          </svg>""",
         "footer_note_html": "* 速解：對數就是「次方」；看到底數不同先用換底公式或連鎖律相消",
         "guide_html": "強調對數「真數必大於 0、底數大於 0 且不等於 1」是解對數方程式時最常忘記驗算的限制。",
         "points_list": ["對數連鎖律：logₐb · log_b c · log_c d = logₐd。"],
@@ -112,11 +117,19 @@ SH_CURRICULUM = [
             <div><span class="cy">對稱中心配方</span>：f(x) = a(x−h)<sup>3</sup> + p(x−h) + k → 中心 <span class="red-mark-box">(h, k)</span></div>
             <div><span class="cy">高次不等式</span>：分解因式 → 畫數線「<span class="red-underline">右正起頭、奇穿偶不穿</span>」</div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>解：(x − 1)(x − 2)<sup>2</sup>(x − 4) ≤ 0</div>
-            <div>根為 1, 2(偶次重根), 4</div>
-            <div>穿針引線（2 處反彈）：<span class="red-mark-box">1 ≤ x ≤ 4</span>（含 x=2）</div>
-            <div>分式不等式 <span class="frac"><span class="num">A</span><span class="den">B</span></span> ≥ 0 ⇔ <span class="cy">A·B ≥ 0 且 B ≠ 0</span></div>
+        "right_visual_html": """<svg viewBox="0 0 320 75" xmlns="http://www.w3.org/2000/svg">
+            <line x1="25" y1="42" x2="295" y2="42" stroke="#111827" stroke-width="2"/>
+            <path d="M 45 14 Q 68 42 85 52 Q 115 65 145 42 Q 175 65 215 42 Q 245 18 275 12" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+            <circle cx="85" cy="42" r="3.5" fill="#111827"/>
+            <circle cx="145" cy="42" r="3.5" fill="#B45309"/>
+            <circle cx="215" cy="42" r="3.5" fill="#111827"/>
+            <text x="85" y="68" text-anchor="middle" font-size="11" font-weight="800">1</text>
+            <text x="145" y="68" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">2(偶彈)</text>
+            <text x="215" y="68" text-anchor="middle" font-size="11" font-weight="800">4</text>
+            <text x="265" y="28" text-anchor="middle" font-size="10.5" font-weight="800" fill="#DC2626">右正起頭</text>
+          </svg>
+          <div class="eq-box">
+            <div>解 (x−1)(x−2)<sup>2</sup>(x−4)≤0 → <span class="red-mark-box">1 ≤ x ≤ 4</span>；分式用 A·B≥0 且 B≠0</div>
           </div>""",
         "footer_note_html": "* 速解：分式不等式絕對不可直接乘掉分母（正負未知），改為 A·B 與 B≠0！",
         "guide_html": "穿針引線法要注意「所有 (x − α) 的 x 係數要先調成正的」，以及「偶次方根點在 ≥0 / ≤0 時是否要納入」。",
@@ -171,12 +184,19 @@ SH_CURRICULUM = [
             <div><span class="cy">獨立事件</span>：P(A ∩ B) ＝ <span class="red-underline">P(A) · P(B)</span></div>
             <div><span class="cy">期望值</span>：E(X) ＝ Σ x<sub>i</sub> · P(X = x<sub>i</sub>)（具線性性質）</div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>貝氏定理（果推因）標準流程：</div>
-            <div>1. 畫「<span class="cy">樹狀圖</span>」或「2×2 列聯表」</div>
-            <div>2. 分母 ＝ 所有走到該結果的機率總和</div>
-            <div>3. 分子 ＝ 目標路徑機率</div>
-          </div>""",
+        "right_visual_html": """<svg viewBox="0 0 320 82" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="30" cy="41" r="4" fill="#111827"/>
+            <line x1="30" y1="41" x2="120" y2="20" stroke="#111827" stroke-width="2"/>
+            <line x1="30" y1="41" x2="120" y2="62" stroke="#111827" stroke-width="2"/>
+            <line x1="120" y1="20" x2="225" y2="12" stroke="#DC2626" stroke-width="2"/>
+            <line x1="120" y1="20" x2="225" y2="30" stroke="#94A3B8" stroke-width="1.5"/>
+            <line x1="120" y1="62" x2="225" y2="52" stroke="#B45309" stroke-width="2"/>
+            <line x1="120" y1="62" x2="225" y2="72" stroke="#94A3B8" stroke-width="1.5"/>
+            <text x="120" y="13" text-anchor="middle" font-size="10.5" font-weight="800">因 B₁</text>
+            <text x="120" y="76" text-anchor="middle" font-size="10.5" font-weight="800">因 B₂</text>
+            <text x="262" y="15" font-size="10.5" font-weight="800" fill="#DC2626">→ 果 A (分子)</text>
+            <text x="262" y="55" font-size="10.5" font-weight="800" fill="#B45309">→ 果 A (分母相加)</text>
+          </svg>""",
         "footer_note_html": "* 速解：互斥（不能同時發生 P(A∩B)=0）與獨立（互不影響）是完全不同的概念！",
         "guide_html": "醫學快篩偽陽性（貝氏定理）是 108 課綱素養必考題，用 10000 人列聯表講解比背公式清楚十倍。",
         "points_list": ["條件機率問法：「已知…的條件下，求…的機率」。"],
@@ -210,11 +230,16 @@ SH_CURRICULUM = [
             <div><span class="cy">正弦定理</span>：<span class="frac"><span class="num">a</span><span class="den">sinA</span></span> = <span class="frac"><span class="num">b</span><span class="den">sinB</span></span> = <span class="frac"><span class="num">c</span><span class="den">sinC</span></span> = <span class="red-mark-box">2R</span></div>
             <div><span class="cy">餘弦定理</span>：<span class="red-underline">c<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup> − 2ab cosC</span></div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>三角轉換口訣：<span class="cy">奇變偶不變，正負看象限</span></div>
-            <div>面積公式：△ = <span class="red-mark-box">1/2 ab sinC</span></div>
-            <div>cosC = <span class="frac"><span class="num">a<sup>2</sup> + b<sup>2</sup> − c<sup>2</sup></span><span class="den">2ab</span></span>（三邊求角度！）</div>
-          </div>""",
+        "right_visual_html": """<svg viewBox="0 0 320 75" xmlns="http://www.w3.org/2000/svg">
+            <line x1="30" y1="38" x2="150" y2="38" stroke="#111827" stroke-width="2"/>
+            <line x1="90" y1="6" x2="90" y2="70" stroke="#111827" stroke-width="2"/>
+            <text x="122" y="24" text-anchor="middle" font-size="11" font-weight="800" fill="#DC2626">一: 全(+)</text>
+            <text x="58" y="24" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">二: sin(+)</text>
+            <text x="58" y="58" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">三: tan(+)</text>
+            <text x="122" y="58" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">四: cos(+)</text>
+            <text x="235" y="28" text-anchor="middle" font-size="11.5" font-weight="800">面積 = ½ ab sinC</text>
+            <text x="235" y="50" text-anchor="middle" font-size="11" font-weight="800" fill="#DC2626">cosC = (a²+b²−c²)/(2ab)</text>
+          </svg>""",
         "footer_note_html": "* 速解：已知「兩角一邊」或「外接圓」用正弦；已知「三邊」或「兩邊一夾角」用餘弦",
         "guide_html": "把廣義角座標定義（sin=y/r, cos=x/r）講清楚，學生就不會忘記 90°, 180° 的三角比數值。",
         "points_list": ["海龍公式：△ = √[s(s−a)(s−b)(s−c)]，其中 s = (a+b+c)/2。"],
@@ -290,10 +315,19 @@ SH_CURRICULUM = [
             <div><span class="cy">垂直判定</span>：u ⊥ v ⇔ <span class="red-underline">u·v = 0</span></div>
             <div><span class="cy">柯西不等式</span>：(a<sub>1</sub><sup>2</sup>+a<sub>2</sub><sup>2</sup>)(b<sub>1</sub><sup>2</sup>+b<sub>2</sub><sup>2</sup>) ≥ <span class="red-mark-box">(a<sub>1</sub>b<sub>1</sub>+a<sub>2</sub>b<sub>2</sub>)<sup>2</sup></span></div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>三點共線性質：OP = αOA + βOB 且 <span class="cy">α + β = 1</span></div>
-            <div>投影量 = <span class="frac"><span class="num">u·v</span><span class="den">|v|</span></span>；正射影 = <span class="frac"><span class="num">u·v</span><span class="den">|v|<sup>2</sup></span></span> v</div>
-            <div>三角形面積 = <span class="red-mark-box">1/2 <span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">|u|<sup>2</sup>|v|<sup>2</sup> − (u·v)<sup>2</sup></span></span></span> = 1/2 |x<sub>1</sub>y<sub>2</sub>−x<sub>2</sub>y<sub>1</sub>|</div>
+        "right_visual_html": """<svg viewBox="0 0 320 68" xmlns="http://www.w3.org/2000/svg">
+            <line x1="35" y1="54" x2="180" y2="54" stroke="#111827" stroke-width="2.5"/>
+            <line x1="35" y1="54" x2="125" y2="14" stroke="#B45309" stroke-width="2.5"/>
+            <line x1="125" y1="14" x2="125" y2="54" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <line x1="35" y1="54" x2="125" y2="54" stroke="#DC2626" stroke-width="3.5"/>
+            <text x="72" y="28" font-size="11" font-weight="800" fill="#B45309">u</text>
+            <text x="165" y="48" font-size="11" font-weight="800">v</text>
+            <text x="80" y="66" text-anchor="middle" font-size="10.5" font-weight="800" fill="#DC2626">正射影</text>
+            <text x="250" y="30" text-anchor="middle" font-size="11" font-weight="800">共線：α + β = 1</text>
+            <text x="250" y="50" text-anchor="middle" font-size="11" font-weight="800" fill="#DC2626">面積 = ½|x₁y₂−x₂y₁|</text>
+          </svg>
+          <div class="eq-box">
+            <div>正射影 = <span class="frac"><span class="num">u·v</span><span class="den">|v|<sup>2</sup></span></span> v；面積 = <span class="red-mark-box">½ <span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">|u|<sup>2</sup>|v|<sup>2</sup>−(u·v)<sup>2</sup></span></span></span></div>
           </div>""",
         "footer_note_html": "* 速解：向量拆解「頭尾相接（AB = OB − OA）」，看到平方求極值用柯西",
         "guide_html": "平面向量是連結幾何與線性代數的關鍵，特別強調正射影公式不要背錯分母（是 |v|<sup>2</sup>）。",
@@ -489,10 +523,20 @@ SH_CURRICULUM = [
             <div><span class="cy">微積分基本定理</span>：<span class="op-stack"><span class="op-sup">b</span><span class="op-main">∫</span><span class="op-sub">a</span></span> f(x)dx ＝ <span class="red-underline">F(b) − F(a)</span></div>
             <div><span class="cy">兩曲線間面積</span>：<span class="op-stack"><span class="op-sup">b</span><span class="op-main">∫</span><span class="op-sub">a</span></span> |f(x) − g(x)| dx（上減下）</div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>黎曼和轉積分：<span class="op-stack"><span class="op-main">lim</span><span class="op-sub">n→∞</span></span> <span class="frac"><span class="num">1</span><span class="den">n</span></span> Σ f(<span class="frac"><span class="num">k</span><span class="den">n</span></span>) ＝ <span class="red-mark-box"><span class="op-stack"><span class="op-sup">1</span><span class="op-main">∫</span><span class="op-sub">0</span></span> f(x) dx</span></div>
-            <div>繞 x 軸旋轉體體積：V = <span class="cy">π <span class="op-stack"><span class="op-sup">b</span><span class="op-main">∫</span><span class="op-sub">a</span></span> [f(x)]<sup>2</sup> dx</span></div>
-            <div>拋物線與直線所圍面積速解：<span class="red-mark-box"><span class="frac"><span class="num">|a|</span><span class="den">6</span></span> (β − α)<sup>3</sup></span></div>
+        "right_visual_html": """<svg viewBox="0 0 320 68" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 55 54 L 55 28 Q 95 8 145 22 L 145 54 Z" fill="#F1F5F9" stroke="none"/>
+            <line x1="25" y1="54" x2="175" y2="54" stroke="#111827" stroke-width="1.5"/>
+            <path d="M 35 40 Q 95 2 165 28" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+            <line x1="55" y1="28" x2="55" y2="54" stroke="#111827" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <line x1="145" y1="22" x2="145" y2="54" stroke="#111827" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <text x="55" y="66" text-anchor="middle" font-size="10.5" font-weight="800">a</text>
+            <text x="145" y="66" text-anchor="middle" font-size="10.5" font-weight="800">b</text>
+            <text x="100" y="42" text-anchor="middle" font-size="10.5" font-weight="800" fill="#B45309">面積</text>
+            <text x="248" y="30" text-anchor="middle" font-size="11" font-weight="800">V = π∫[f(x)]²dx</text>
+            <text x="248" y="50" text-anchor="middle" font-size="11" font-weight="800" fill="#DC2626">拋物線面積 = |a|/6·(β−α)³</text>
+          </svg>
+          <div class="eq-box">
+            <div>黎曼和：<span class="op-stack"><span class="op-main">lim</span><span class="op-sub">n→∞</span></span> <span class="frac"><span class="num">1</span><span class="den">n</span></span> Σ f(<span class="frac"><span class="num">k</span><span class="den">n</span></span>) = <span class="red-mark-box"><span class="op-stack"><span class="op-sup">1</span><span class="op-main">∫</span><span class="op-sub">0</span></span> f(x)dx</span></div>
           </div>""",
         "footer_note_html": "* 速解：求「面積」遇到圖形跑到 x 軸下方時，必須分段加負號（積分可正可負，面積恆正）",
         "guide_html": "黎曼和極限與定積分轉換是分科測驗高頻大題，務必示範如何抓出 1/n (dx) 與 k/n (x)。",
@@ -527,10 +571,19 @@ SH_CURRICULUM = [
             <div><span class="cy">常態分布 68-95-99.7</span>：±1σ(68%)、±2σ(95%)、±3σ(99.7%)</div>
             <div><span class="cy">95% 信賴區間</span>：p̂ ± <span class="red-mark-box">2<span class="sqrt"><svg class="sqrt-svg" viewBox="0 0 14 20" preserveAspectRatio="none" aria-hidden="true"><path d="M 1 12 L 4 12 L 7.5 18.5 L 14 1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sqrt-body">p̂(1−p̂)/n</span></span></span></div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>變異數計算公式：Var(X) = E(X<sup>2</sup>) − [E(X)]<sup>2</sup></div>
-            <div>線性變換：Var(aX + b) = <span class="cy">a<sup>2</sup> Var(X)</span></div>
-            <div>若想把誤差界線縮小為 1/2，樣本數 n 需變為 <span class="red-mark-box">4 倍</span>！</div>
+        "right_visual_html": """<svg viewBox="0 0 320 72" xmlns="http://www.w3.org/2000/svg">
+            <line x1="25" y1="54" x2="295" y2="54" stroke="#111827" stroke-width="1.5"/>
+            <path d="M 40 53 C 85 52, 115 12, 160 12 C 205 12, 235 52, 280 53" fill="#F1F5F9" stroke="#111827" stroke-width="2"/>
+            <line x1="160" y1="12" x2="160" y2="54" stroke="#DC2626" stroke-width="2"/>
+            <line x1="120" y1="26" x2="120" y2="54" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <line x1="200" y1="26" x2="200" y2="54" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <text x="160" y="67" text-anchor="middle" font-size="10.5" font-weight="800" fill="#DC2626">μ</text>
+            <text x="120" y="67" text-anchor="middle" font-size="10" font-weight="700" fill="#B45309">−1σ</text>
+            <text x="200" y="67" text-anchor="middle" font-size="10" font-weight="700" fill="#B45309">+1σ</text>
+            <text x="160" y="42" text-anchor="middle" font-size="10.5" font-weight="800" fill="#B45309">68%</text>
+          </svg>
+          <div class="eq-box">
+            <div>Var(aX+b)=<span class="cy">a<sup>2</sup>Var(X)</span>；誤差縮半 → 樣本數變 <span class="red-mark-box">4 倍</span></div>
           </div>""",
         "footer_note_html": "* 速解：「95% 信賴區間」不是母體比例有 95% 機率落在此區間，而是「抽樣 100 次約有 95 個區間包含 p」",
         "guide_html": "數A/數B 共同重要統計觀念：民調正負誤差與樣本數 n 的平方根成反比。",

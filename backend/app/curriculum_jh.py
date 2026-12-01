@@ -77,11 +77,18 @@ JH_CURRICULUM = [
             <div><span class="cy">最大公因數 (a, b)</span>：取<span class="red-mark-box">共同質因數、最小次方</span></div>
             <div><span class="cy">最小公倍數 [a, b]</span>：取<span class="red-mark-box">全部質因數、最大次方</span></div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>設 A = 2<sup>3</sup> × 3<sup>2</sup> × 5，B = 2<sup>2</sup> × 3<sup>3</sup> × 7</div>
-            <div>(A, B) = 2<sup>2</sup> × 3<sup>2</sup> = <span class="red-mark-box">36</span></div>
-            <div>[A, B] = <span class="cy">2<sup>3</sup> × 3<sup>3</sup> × 5 × 7</span></div>
-            <div>性質：(A, B) × [A, B] = <span class="red-underline">A × B</span></div>
+        "right_visual_html": """<svg viewBox="0 0 320 82" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="122" cy="40" r="32" fill="none" stroke="#111827" stroke-width="2"/>
+            <circle cx="178" cy="40" r="32" fill="none" stroke="#111827" stroke-width="2"/>
+            <text x="102" y="44" text-anchor="middle" font-size="11" font-weight="800">A(5)</text>
+            <text x="150" y="38" text-anchor="middle" font-size="10.5" font-weight="800" fill="#DC2626">GCD</text>
+            <text x="150" y="51" text-anchor="middle" font-size="10" font-weight="800" fill="#DC2626">2²·3²</text>
+            <text x="198" y="44" text-anchor="middle" font-size="11" font-weight="800">B(7)</text>
+            <text x="268" y="36" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">全部聯集</text>
+            <text x="268" y="52" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">= LCM</text>
+          </svg>
+          <div class="eq-box">
+            <div>性質：(A, B) × [A, B] = <span class="red-underline">A × B</span>（GCD=36）</div>
           </div>""",
         "footer_note_html": "* 速解：1 不是質數，2 是唯一的偶質數！",
         "guide_html": "用「交集找公因數（取小）、聯集找公倍數（取大）」幫助記憶，並提醒應用題何時求 GCD（分裝裁切）與 LCM（同時相遇）。",
@@ -115,10 +122,17 @@ JH_CURRICULUM = [
             <div><span class="cy">移項法則</span>：跨過「＝」要<span class="red-mark-box">變號</span>（＋變−、×變÷）</div>
             <div><span class="cy">去分母</span>：兩邊同乘分母的<span class="red-underline">最小公倍數</span></div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>解：<span class="frac"><span class="num">x − 1</span><span class="den">2</span></span> − <span class="frac"><span class="num">x + 2</span><span class="den">3</span></span> = 1</div>
-            <div>同乘 <span class="cy">6</span>：3(x − 1) − 2(x + 2) = <span class="red-underline">6</span></div>
-            <div>3x − 3 − 2x − 4 = 6 → x = <span class="red-mark-box">13</span></div>
+        "right_visual_html": """<svg viewBox="0 0 320 68" xmlns="http://www.w3.org/2000/svg">
+            <line x1="65" y1="38" x2="255" y2="38" stroke="#111827" stroke-width="2.5"/>
+            <polygon points="160,40 148,58 172,58" fill="#F1F5F9" stroke="#111827" stroke-width="2"/>
+            <rect x="82" y="14" width="46" height="22" fill="#FFFFFF" stroke="#111827" stroke-width="2"/>
+            <rect x="192" y="14" width="46" height="22" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+            <text x="105" y="29" text-anchor="middle" font-size="11" font-weight="800">左式</text>
+            <text x="215" y="29" text-anchor="middle" font-size="11" font-weight="800" fill="#DC2626">右式</text>
+            <text x="160" y="25" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">同×6 保持平衡</text>
+          </svg>
+          <div class="eq-box">
+            <div><span class="frac"><span class="num">x−1</span><span class="den">2</span></span> − <span class="frac"><span class="num">x+2</span><span class="den">3</span></span> = 1 → 3(x−1) − 2(x+2) = <span class="red-underline">6</span> → <span class="red-mark-box">x = 13</span></div>
           </div>""",
         "footer_note_html": "* 速解：去分母時「整數項 1 也要乘 6」，分子多項式要加括號！",
         "guide_html": "對比「化簡代數式（不能亂去分母）」與「解方程式（等號兩邊可同乘公倍數去分母）」的根本差異。",
@@ -198,10 +212,19 @@ JH_CURRICULUM = [
             <div><span class="cy">數線畫法</span>：含等號（≤, ≥）畫<span class="cy">實心點</span>；不含畫空心圈</div>
           </div>""",
         "right_visual_html": """<div class="eq-box">
-            <div>例：−2x + 5 ≤ 11</div>
-            <div>−2x ≤ 6 → 兩邊同除以 <span class="cy">−2</span>（轉向！）</div>
-            <div>x <span class="red-mark-box">≥</span> −3</div>
-          </div>""",
+            <div>例：−2x + 5 ≤ 11 → −2x ≤ 6（同除 <span class="cy">−2</span> 轉向！）→ x <span class="red-mark-box">≥</span> −3</div>
+          </div>
+          <svg viewBox="0 0 320 62" xmlns="http://www.w3.org/2000/svg">
+            <line x1="25" y1="38" x2="295" y2="38" stroke="#111827" stroke-width="2"/>
+            <polygon points="295,34 303,38 295,42" fill="#111827"/>
+            <line x1="110" y1="38" x2="292" y2="38" stroke="#DC2626" stroke-width="4"/>
+            <line x1="110" y1="16" x2="275" y2="16" stroke="#DC2626" stroke-width="2.5"/>
+            <line x1="110" y1="16" x2="110" y2="38" stroke="#DC2626" stroke-width="2"/>
+            <polygon points="275,12 283,16 275,20" fill="#DC2626"/>
+            <circle cx="110" cy="38" r="5" fill="#DC2626"/>
+            <text x="110" y="56" text-anchor="middle" font-size="11.5" font-weight="800" fill="#DC2626">−3 (實心)</text>
+            <text x="200" y="56" text-anchor="middle" font-size="11" font-weight="700">0</text>
+          </svg>""",
         "footer_note_html": "* 速解：解不等式跟解方程式完全一樣，只差「乘除負數要變方向」",
         "guide_html": "用 −3 < 2 兩邊同乘 −1 變成 3 > −2 讓學生秒懂為何要轉向。",
         "points_list": ["應用題關鍵字翻譯：「超過 (>)」、「至少 (≥)」、「未滿 (<)」、「不超過 (≤)」。"],
@@ -343,10 +366,16 @@ JH_CURRICULUM = [
             <div>② <span class="cy">等差中項</span>：b ＝ (a + c) / 2</div>
             <div>③ <span class="cy">前 n 項和</span>：S<sub>n</sub> ＝ <span class="red-mark-box"><span class="frac"><span class="num">n(a<sub>1</sub> + a<sub>n</sub>)</span><span class="den">2</span></span></span> ＝ <span class="frac"><span class="num">n[2a<sub>1</sub>+(n−1)d]</span><span class="den">2</span></span></div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>例：3, 7, 11, …，求 a<sub>10</sub> 與 S<sub>10</sub>？</div>
-            <div>d = 4 → a<sub>10</sub> = 3 + 9×4 = <span class="red-mark-box">39</span></div>
-            <div>S<sub>10</sub> = <span class="frac"><span class="num">10 × (3 + 39)</span><span class="den">2</span></span> = <span class="red-mark-box">210</span></div>
+        "right_visual_html": """<svg viewBox="0 0 320 75" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="55,14 145,14 195,62 55,62" fill="#F1F5F9" stroke="#111827" stroke-width="2"/>
+            <polygon points="155,14 255,14 255,62 205,62" fill="none" stroke="#DC2626" stroke-width="2" stroke-dasharray="4,2"/>
+            <text x="100" y="28" text-anchor="middle" font-size="11" font-weight="800">上底 a₁</text>
+            <text x="115" y="56" text-anchor="middle" font-size="11" font-weight="800">下底 aₙ</text>
+            <text x="42" y="42" text-anchor="middle" font-size="11" font-weight="800" fill="#B45309">高 n</text>
+            <text x="225" y="40" text-anchor="middle" font-size="10.5" font-weight="800" fill="#DC2626">倒扣拼長方形</text>
+          </svg>
+          <div class="eq-box">
+            <div>例：3, 7, 11… → a<sub>10</sub>=3+9×4=<span class="red-mark-box">39</span>；S<sub>10</sub>=<span class="frac"><span class="num">10(3+39)</span><span class="den">2</span></span>=<span class="red-mark-box">210</span></div>
           </div>""",
         "footer_note_html": "* 速解：奇數項的級數和 Sₙ ＝ 「項數 × 正中間項」！",
         "guide_html": "用梯形面積「(上底+下底)×高÷2」類比級數和公式，學生一輩子忘不掉。",
@@ -403,10 +432,18 @@ JH_CURRICULUM = [
             <div><span class="cy">地雷區</span>：<span class="red-underline">SSA 與 AAA 不一定全等</span>！</div>
             <div><span class="cy">邊角關係</span>：兩邊和 &gt; 第三邊 &gt; 兩邊差；大角對大邊</div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>三邊 5, 8, x：則 <span class="cy">8 − 5 &lt; x &lt; 8 + 5</span> → 3 &lt; x &lt; 13</div>
-            <div>樞紐定理：兩邊固定時，夾角越大對邊越長</div>
-            <div>全等符號：△ABC ≅ △DEF（頂點必須照順序對應）</div>
+        "right_visual_html": """<svg viewBox="0 0 320 75" xmlns="http://www.w3.org/2000/svg">
+            <line x1="40" y1="58" x2="155" y2="58" stroke="#111827" stroke-width="2.5"/>
+            <line x1="40" y1="58" x2="105" y2="18" stroke="#B45309" stroke-width="2.5"/>
+            <line x1="105" y1="18" x2="155" y2="58" stroke="#DC2626" stroke-width="2" stroke-dasharray="4,2"/>
+            <text x="95" y="71" text-anchor="middle" font-size="11" font-weight="800">8</text>
+            <text x="65" y="34" font-size="11" font-weight="800" fill="#B45309">5</text>
+            <text x="138" y="34" font-size="11" font-weight="800" fill="#DC2626">x</text>
+            <text x="240" y="34" text-anchor="middle" font-size="11.5" font-weight="800">兩邊合攏 → 8−5</text>
+            <text x="240" y="54" text-anchor="middle" font-size="11.5" font-weight="800" fill="#DC2626">兩邊拉平 → 8+5</text>
+          </svg>
+          <div class="eq-box">
+            <div>範圍：<span class="cy">3 &lt; x &lt; 13</span>；全等頂點須照順序對應</div>
           </div>""",
         "footer_note_html": "* 速解：寫全等證明時「先圈出共用邊、對頂角、平行內錯角」",
         "guide_html": "畫出「同一邊與同一銳角卻有兩種畫法」的圖讓學生秒記為什麼 SSA 不能保證全等。",
@@ -493,10 +530,22 @@ JH_CURRICULUM = [
             <div>② <span class="cy">內心 (I)</span>：三內角<span class="red-underline">角平分線</span>交點 → 到三邊等距（內切圓心）</div>
             <div>③ <span class="cy">重心 (G)</span>：三<span class="red-underline">中線</span>交點 → 頂點到 G : G 到對邊 = <span class="red-mark-box">2 : 1</span></div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div><span class="cy">外心角</span>：銳角 ∠BOC = 2∠A；直角外心在<span class="red-mark-box">斜邊中點</span></div>
-            <div><span class="cy">內心公式</span>：∠BIC = 90° + 1/2 ∠A；面積 = <span class="red-mark-box">1/2 r·s</span></div>
-            <div><span class="cy">重心面積</span>：三中線將面積六等分；G 坐標 = <span class="frac"><span class="num">A+B+C</span><span class="den">3</span></span></div>
+        "right_visual_html": """<svg viewBox="0 0 320 75" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="55" cy="36" r="24" fill="none" stroke="#111827" stroke-width="1.5" stroke-dasharray="3,2"/>
+            <polygon points="55,12 34,48 76,48" fill="none" stroke="#111827" stroke-width="2"/>
+            <circle cx="55" cy="36" r="2.5" fill="#DC2626"/>
+            <text x="55" y="70" text-anchor="middle" font-size="10.5" font-weight="800">O 外接圓</text>
+            <polygon points="160,12 135,52 185,52" fill="none" stroke="#111827" stroke-width="2"/>
+            <circle cx="160" cy="39" r="12" fill="none" stroke="#B45309" stroke-width="1.8"/>
+            <circle cx="160" cy="39" r="2.5" fill="#DC2626"/>
+            <text x="160" y="70" text-anchor="middle" font-size="10.5" font-weight="800">I 內切圓</text>
+            <polygon points="265,12 240,52 290,52" fill="none" stroke="#111827" stroke-width="2"/>
+            <line x1="265" y1="12" x2="265" y2="52" stroke="#DC2626" stroke-width="1.5"/>
+            <circle cx="265" cy="39" r="2.8" fill="#DC2626"/>
+            <text x="265" y="70" text-anchor="middle" font-size="10.5" font-weight="800">G 重心 (2:1)</text>
+          </svg>
+          <div class="eq-box">
+            <div>∠BOC=2∠A；∠BIC=90°+½∠A；面積=½rs；G=<span class="frac"><span class="num">A+B+C</span><span class="den">3</span></span></div>
           </div>""",
         "footer_note_html": "* 速解：直角三角形外接圓半徑 R = 斜邊/2；內切圓半徑 r = (兩股和−斜邊)/2",
         "guide_html": "三心最容易搞混「作圖線」與「等距對象」，用「外-頂、內-邊、重-面積」三字訣區分。",
@@ -563,10 +612,20 @@ JH_CURRICULUM = [
             <div><span class="cy">錐體體積</span> ＝ <span class="red-mark-box">1/3 × 底面積 × 高</span></div>
             <div><span class="cy">圓錐側面扇形</span>：弧長 ＝ <span class="red-underline">底圓周長 2πr</span></div>
           </div>""",
-        "right_visual_html": """<div class="eq-box">
-            <div>圓錐側面扇形圓心角 θ：</div>
-            <div><span class="frac"><span class="num">θ</span><span class="den">360°</span></span> ＝ <span class="red-mark-box"><span class="frac"><span class="num">底圓半徑 r</span><span class="den">母線長 R</span></span></span></div>
-            <div>圓錐側面積 ＝ <span class="cy">π R r</span></div>
+        "right_visual_html": """<svg viewBox="0 0 320 78" xmlns="http://www.w3.org/2000/svg">
+            <line x1="65" y1="12" x2="35" y2="62" stroke="#111827" stroke-width="2"/>
+            <line x1="65" y1="12" x2="95" y2="62" stroke="#111827" stroke-width="2"/>
+            <ellipse cx="65" cy="62" rx="30" ry="8" fill="#F1F5F9" stroke="#111827" stroke-width="2"/>
+            <text x="86" y="36" font-size="10.5" font-weight="800" fill="#B45309">R</text>
+            <text x="76" y="65" font-size="10.5" font-weight="800" fill="#DC2626">r</text>
+            <text x="122" y="42" font-size="14" font-weight="800">→</text>
+            <path d="M 160 15 L 225 48 A 55 55 0 0 1 160 70 Z" fill="#F1F5F9" stroke="#111827" stroke-width="2"/>
+            <text x="192" y="28" font-size="10.5" font-weight="800" fill="#B45309">R</text>
+            <text x="175" y="48" font-size="10.5" font-weight="800">θ</text>
+            <text x="242" y="65" font-size="10.5" font-weight="800" fill="#DC2626">弧長=2πr</text>
+          </svg>
+          <div class="eq-box">
+            <div><span class="frac"><span class="num">θ</span><span class="den">360°</span></span> = <span class="red-mark-box"><span class="frac"><span class="num">r</span><span class="den">R</span></span></span>；側面積 = <span class="cy">π R r</span></div>
           </div>""",
         "footer_note_html": "* 速解：圓錐展開扇形「圓心角比例 ＝ r / R」，側面積直接背 πRr 秒殺！",
         "guide_html": "用「扇形弧長＝底圓周長」推導出 θ/360 = r/R，會考幾何題直接省下兩分鐘。",
